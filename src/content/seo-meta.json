@@ -1,0 +1,884 @@
+{
+  "home": {
+    "title": "iPhone Repair Dubai | Same Day, Original Parts, Warranty",
+    "description": "iPhone repair in Dubai with original parts. Screen, battery & camera fixed in 20 minutes at your door — best quality, honest prices, 1-year warranty.",
+    "keywords": "iphone repair dubai, iphone repair near me dubai, best iphone repair dubai, affordable iphone repair dubai, same day iphone repair dubai, original iphone parts dubai, doorstep iphone repair dubai, iphone repair cost dubai",
+    "changefreq": "weekly",
+    "priority": 1,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      }
+    ]
+  },
+  "guidelines": {
+    "title": "iPhone Repair Standards in Dubai | Trained Technicians",
+    "description": "The iPhone repair standards in Dubai behind every job — Level-4 trained technicians, honest parts grading, IP68 re-sealing and a free 34-point quality check.",
+    "keywords": "iphone repair standards dubai, iphone technician dubai, original iphone parts dubai, genuine iphone parts dubai, ip68 iphone repair dubai, trusted iphone repair dubai, best iphone repair shop dubai",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Standards in Dubai",
+        "path": "/guidelines"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "iPhone Repair Dubai FAQs | Price, Time, Warranty Answered",
+    "description": "iPhone repair Dubai FAQs answered — how much it costs, how long it takes, parts quality and warranty cover. Straight answers from our own technicians.",
+    "keywords": "iphone repair dubai faq, iphone repair cost dubai, iphone repair price dubai, how long does iphone repair take dubai, iphone repair warranty dubai, is iphone screen repair worth it dubai, iphone repair questions dubai",
+    "changefreq": "weekly",
+    "priority": 0.7,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Dubai FAQs",
+        "path": "/faqs"
+      }
+    ]
+  },
+  "iphone-screen-replacement-dubai": {
+    "title": "iPhone Screen Replacement in Dubai | Same Day, Original OLED",
+    "description": "iPhone screen replacement in Dubai using original OLED panels. TrueTone & Face ID kept, IP68 re-sealed, 1-year warranty and honest pricing. Book today.",
+    "keywords": "iphone screen replacement in dubai, iphone screen repair dubai, cracked iphone screen dubai, iphone screen replacement cost dubai, best iphone screen replacement dubai, original iphone screen dubai, iphone oled replacement dubai, iphone screen repair near me",
+    "changefreq": "weekly",
+    "priority": 0.9,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Screen Replacement in Dubai",
+        "path": "/iphone-screen-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone Screen Replacement in Dubai",
+      "serviceType": "iPhone Screen Replacement in Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-battery-replacement-dubai": {
+    "title": "iPhone Battery Replacement in Dubai | Genuine Cells, 20 Min",
+    "description": "iPhone battery replacement in Dubai with genuine 0-cycle cells. 100% battery health restored in 20 minutes at your door. Affordable and warrantied. Book today.",
+    "keywords": "iphone battery replacement in dubai, iphone battery repair dubai, iphone battery replacement cost dubai, genuine iphone battery dubai, iphone battery health dubai, cheap iphone battery replacement dubai, replace iphone battery near me",
+    "changefreq": "weekly",
+    "priority": 0.9,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Battery Replacement in Dubai",
+        "path": "/iphone-battery-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone Battery Replacement in Dubai",
+      "serviceType": "iPhone Battery Replacement in Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-camera-replacement-dubai": {
+    "title": "iPhone Camera Replacement in Dubai | OEM Lens, Same Day",
+    "description": "iPhone camera replacement in Dubai using OEM modules. Rear, front & lens glass rebuilt with OIS restored in a dust-free lab. 1-year warranty. Book today.",
+    "keywords": "iphone camera replacement in dubai, iphone camera repair dubai, iphone rear camera replacement dubai, iphone front camera repair dubai, iphone camera glass replacement dubai, blurry iphone camera fix dubai, iphone camera repair cost dubai",
+    "changefreq": "weekly",
+    "priority": 0.9,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Camera Replacement in Dubai",
+        "path": "/iphone-camera-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone Camera Replacement in Dubai",
+      "serviceType": "iPhone Camera Replacement in Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "macbook-repair-dubai": {
+    "title": "MacBook Repair Dubai | Free Pickup, Affordable, Board-Level",
+    "description": "MacBook repair in Dubai — screen, battery, keyboard, liquid damage and board-level micro-soldering for Air and Pro. Free diagnostic and free collection.",
+    "keywords": "macbook repair dubai, macbook screen replacement dubai, macbook battery replacement dubai, macbook water damage repair dubai, macbook keyboard repair dubai, macbook logic board repair dubai, macbook repair near me dubai, macbook repair cost dubai",
+    "changefreq": "weekly",
+    "priority": 0.9,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "MacBook Repair Dubai",
+        "path": "/macbook-repair-dubai"
+      }
+    ],
+    "service": {
+      "name": "MacBook Repair Dubai",
+      "serviceType": "MacBook Repair Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "ipad-repair-dubai": {
+    "title": "iPad Repair Dubai | Same Day Screen & Battery, Free Pickup",
+    "description": "iPad repair in Dubai — cracked screen, ghost touch, battery, charging port and water damage on every iPad Pro, Air and mini. Free collection and written quote.",
+    "keywords": "ipad repair dubai, ipad screen replacement dubai, ipad battery replacement dubai, ipad pro screen replacement dubai, ipad charging port repair dubai, ipad glass replacement dubai, ipad repair near me dubai, ipad screen repair cost dubai",
+    "changefreq": "weekly",
+    "priority": 0.9,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPad Repair Dubai",
+        "path": "/ipad-repair-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPad Repair Dubai",
+      "serviceType": "iPad Repair Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-back-glass-replacement-dubai": {
+    "title": "iPhone Back Glass Replacement Dubai | Laser Fit, Same Day",
+    "description": "iPhone back glass replacement in Dubai by laser separation — no frame warping, wireless charging protected, colour-matched panels. Free collection. Book today.",
+    "keywords": "iphone back glass replacement dubai, iphone back glass repair dubai, cracked iphone back glass dubai, iphone back glass replacement cost dubai, iphone rear glass replacement dubai, iphone camera glass replacement dubai, laser back glass repair dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Back Glass Replacement Dubai",
+        "path": "/iphone-back-glass-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone Back Glass Replacement Dubai",
+      "serviceType": "iPhone Back Glass Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-water-damage-repair-dubai": {
+    "title": "iPhone Water Damage Repair Dubai | Same-Day Board Rescue",
+    "description": "iPhone water damage repair in Dubai — ultrasonic board cleaning & micro-soldering with same-day recovery. Free diagnostic, no recovery no fee. Call now.",
+    "keywords": "iphone water damage repair dubai, iphone dropped in water dubai, salt water iphone repair dubai, iphone liquid damage repair dubai, iphone water damage repair cost dubai, iphone data recovery dubai, wet iphone repair near me dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Water Damage Repair Dubai",
+        "path": "/iphone-water-damage-repair-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone Water Damage Repair Dubai",
+      "serviceType": "iPhone Water Damage Repair Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-diagnostics-dubai": {
+    "title": "iPhone Diagnostics in Dubai | Free 34-Point Check, Same Day",
+    "description": "iPhone diagnostics in Dubai — not turning on, boot looping or not charging? Free 34-point check and a written quote before you pay anything. Same-day service.",
+    "keywords": "iphone diagnostics dubai, iphone not turning on dubai, iphone stuck on apple logo dubai, iphone not charging dubai, free iphone diagnostic dubai, iphone logic board repair dubai, dead iphone repair dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Diagnostics in Dubai",
+        "path": "/iphone-diagnostics-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone Diagnostics in Dubai",
+      "serviceType": "iPhone Diagnostics in Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-13-screen-replacement-dubai": {
+    "title": "iPhone 13 Screen Replacement Dubai | Original OLED, 25 Min",
+    "description": "iPhone 13 screen replacement in Dubai with original OLED — green screen fixed, TrueTone & Face ID kept, Pro & Pro Max covered. 1-year warranty. Book today.",
+    "keywords": "iphone 13 screen replacement in dubai, iphone 13 screen repair dubai, iphone 13 green screen fix dubai, iphone 13 pro max screen replacement dubai, iphone 13 screen replacement cost dubai, iphone 13 screen price dubai, cracked iphone 13 screen dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Screen Replacement",
+        "path": "/iphone-screen-replacement-dubai"
+      },
+      {
+        "name": "iPhone 13 Screen Replacement Dubai",
+        "path": "/iphone-13-screen-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 13 Screen Replacement Dubai",
+      "serviceType": "iPhone 13 Screen Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-14-screen-replacement-dubai": {
+    "title": "iPhone 14 Screen Replacement Dubai | Genuine Panel, Same Day",
+    "description": "iPhone 14 screen replacement in Dubai with genuine panels — Dynamic Island and Always-On kept, Plus, Pro & Pro Max covered. Best quality, 25-minute fix.",
+    "keywords": "iphone 14 screen replacement in dubai, iphone 14 screen repair dubai, iphone 14 pro screen replacement dubai, iphone 14 pro max screen replacement dubai, iphone 14 screen replacement cost dubai, iphone 14 plus screen repair dubai, iphone 14 lcd replacement dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Screen Replacement",
+        "path": "/iphone-screen-replacement-dubai"
+      },
+      {
+        "name": "iPhone 14 Screen Replacement Dubai",
+        "path": "/iphone-14-screen-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 14 Screen Replacement Dubai",
+      "serviceType": "iPhone 14 Screen Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-15-screen-replacement-dubai": {
+    "title": "iPhone 15 Screen Replacement Dubai | Original OLED, Warranty",
+    "description": "iPhone 15 screen replacement in Dubai with original OLED — titanium Pro models on factory jigs, Dynamic Island & TrueTone kept. Affordable, warrantied.",
+    "keywords": "iphone 15 screen replacement in dubai, iphone 15 screen repair dubai, iphone 15 pro screen replacement dubai, iphone 15 pro max screen replacement dubai, iphone 15 screen replacement cost dubai, iphone 15 titanium screen repair dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Screen Replacement",
+        "path": "/iphone-screen-replacement-dubai"
+      },
+      {
+        "name": "iPhone 15 Screen Replacement Dubai",
+        "path": "/iphone-15-screen-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 15 Screen Replacement Dubai",
+      "serviceType": "iPhone 15 Screen Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-16-screen-replacement-dubai": {
+    "title": "iPhone 16 Screen Replacement Dubai | Best Price, OEM Panel",
+    "description": "iPhone 16 screen replacement in Dubai with OEM OLED — 6.3″ Pro and 6.9″ Pro Max, Camera Control and Dynamic Island kept. Best price, 1-year warranty.",
+    "keywords": "iphone 16 screen replacement in dubai, iphone 16 screen repair dubai, iphone 16 pro screen replacement dubai, iphone 16 pro max screen replacement dubai, iphone 16 screen replacement cost dubai, iphone 16 camera control repair dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Screen Replacement",
+        "path": "/iphone-screen-replacement-dubai"
+      },
+      {
+        "name": "iPhone 16 Screen Replacement Dubai",
+        "path": "/iphone-16-screen-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 16 Screen Replacement Dubai",
+      "serviceType": "iPhone 16 Screen Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-17-screen-replacement-dubai": {
+    "title": "iPhone 17 Screen Replacement Dubai | Same Day, Original OLED",
+    "description": "iPhone 17 screen replacement in Dubai with original OLED — Air, Pro and Pro Max, ProMotion 120Hz and Ceramic Shield 2 handled properly. Same-day service.",
+    "keywords": "iphone 17 screen replacement in dubai, iphone 17 screen repair dubai, iphone 17 pro max screen replacement dubai, iphone 17 air screen repair dubai, iphone 17 screen replacement cost dubai, iphone 17 pro screen price dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Screen Replacement",
+        "path": "/iphone-screen-replacement-dubai"
+      },
+      {
+        "name": "iPhone 17 Screen Replacement Dubai",
+        "path": "/iphone-17-screen-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 17 Screen Replacement Dubai",
+      "serviceType": "iPhone 17 Screen Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-13-battery-replacement-dubai": {
+    "title": "iPhone 13 Battery Replacement Dubai | 100% Health, 20 Min",
+    "description": "iPhone 13 battery replacement in Dubai with genuine 0-cycle cells — 100% battery health restored, Pro, Pro Max & Mini covered. Affordable, 20 minutes.",
+    "keywords": "iphone 13 battery replacement in dubai, iphone 13 battery repair dubai, iphone 13 pro max battery replacement dubai, iphone 13 battery replacement cost dubai, iphone 13 battery health dubai, iphone 13 mini battery replacement dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Battery Replacement",
+        "path": "/iphone-battery-replacement-dubai"
+      },
+      {
+        "name": "iPhone 13 Battery Replacement Dubai",
+        "path": "/iphone-13-battery-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 13 Battery Replacement Dubai",
+      "serviceType": "iPhone 13 Battery Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-14-battery-replacement-dubai": {
+    "title": "iPhone 14 Battery Replacement Dubai | Genuine Cells, Fast",
+    "description": "iPhone 14 battery replacement in Dubai with genuine 0-cycle cells — Plus, Pro & Pro Max, 100% battery health restored in 20 minutes. Affordable, warrantied.",
+    "keywords": "iphone 14 battery replacement in dubai, iphone 14 battery repair dubai, iphone 14 pro max battery replacement dubai, iphone 14 plus battery replacement dubai, iphone 14 battery replacement cost dubai, iphone 14 battery price dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Battery Replacement",
+        "path": "/iphone-battery-replacement-dubai"
+      },
+      {
+        "name": "iPhone 14 Battery Replacement Dubai",
+        "path": "/iphone-14-battery-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 14 Battery Replacement Dubai",
+      "serviceType": "iPhone 14 Battery Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-15-battery-replacement-dubai": {
+    "title": "iPhone 15 Battery Replacement Dubai | 100% Health, Same Day",
+    "description": "iPhone 15 battery replacement in Dubai with genuine 0-cycle cells — USB-C and titanium models, 100% battery health restored. Best price, warrantied.",
+    "keywords": "iphone 15 battery replacement in dubai, iphone 15 battery repair dubai, iphone 15 pro max battery replacement dubai, iphone 15 battery replacement cost dubai, iphone 15 battery health dubai, iphone 15 usb-c battery dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Battery Replacement",
+        "path": "/iphone-battery-replacement-dubai"
+      },
+      {
+        "name": "iPhone 15 Battery Replacement Dubai",
+        "path": "/iphone-15-battery-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 15 Battery Replacement Dubai",
+      "serviceType": "iPhone 15 Battery Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-16-battery-replacement-dubai": {
+    "title": "iPhone 16 Battery Replacement Dubai | Genuine Cells, 20 Min",
+    "description": "iPhone 16 battery replacement in Dubai with genuine cells — Pro Max 4,685 mAh included, 100% battery health restored in 20 minutes. 1-year warranty.",
+    "keywords": "iphone 16 battery replacement in dubai, iphone 16 battery repair dubai, iphone 16 pro max battery replacement dubai, iphone 16 battery replacement cost dubai, iphone 16 battery health dubai, iphone 16 pro battery price dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Battery Replacement",
+        "path": "/iphone-battery-replacement-dubai"
+      },
+      {
+        "name": "iPhone 16 Battery Replacement Dubai",
+        "path": "/iphone-16-battery-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 16 Battery Replacement Dubai",
+      "serviceType": "iPhone 16 Battery Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-17-battery-replacement-dubai": {
+    "title": "iPhone 17 Battery Replacement Dubai | 100% Health, Warranty",
+    "description": "iPhone 17 battery replacement in Dubai with genuine cells — Air and Pro Max ≈5,000 mAh, 100% battery health restored. Affordable and fully warrantied.",
+    "keywords": "iphone 17 battery replacement in dubai, iphone 17 battery repair dubai, iphone 17 pro max battery replacement dubai, iphone 17 air battery replacement dubai, iphone 17 battery replacement cost dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Battery Replacement",
+        "path": "/iphone-battery-replacement-dubai"
+      },
+      {
+        "name": "iPhone 17 Battery Replacement Dubai",
+        "path": "/iphone-17-battery-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 17 Battery Replacement Dubai",
+      "serviceType": "iPhone 17 Battery Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-13-camera-replacement-dubai": {
+    "title": "iPhone 13 Camera Replacement Dubai | OEM Lens, Same Day",
+    "description": "iPhone 13 camera replacement in Dubai with OEM modules — triple, dual and Mini lenses, rear, front and lens glass with OIS restored. 1-year warranty.",
+    "keywords": "iphone 13 camera replacement in dubai, iphone 13 camera repair dubai, iphone 13 pro camera replacement dubai, iphone 13 rear camera replacement dubai, iphone 13 camera glass replacement dubai, iphone 13 camera repair cost dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Camera Replacement",
+        "path": "/iphone-camera-replacement-dubai"
+      },
+      {
+        "name": "iPhone 13 Camera Replacement Dubai",
+        "path": "/iphone-13-camera-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 13 Camera Replacement Dubai",
+      "serviceType": "iPhone 13 Camera Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-14-camera-replacement-dubai": {
+    "title": "iPhone 14 Camera Replacement Dubai | 48MP OEM, Affordable",
+    "description": "iPhone 14 camera replacement in Dubai with OEM modules — 48MP Pro and 12MP dual lenses, rear and front glass with OIS restored. Affordable, warrantied.",
+    "keywords": "iphone 14 camera replacement in dubai, iphone 14 camera repair dubai, iphone 14 pro max camera replacement dubai, iphone 14 rear camera replacement dubai, iphone 14 camera glass replacement dubai, iphone 14 camera repair cost dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Camera Replacement",
+        "path": "/iphone-camera-replacement-dubai"
+      },
+      {
+        "name": "iPhone 14 Camera Replacement Dubai",
+        "path": "/iphone-14-camera-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 14 Camera Replacement Dubai",
+      "serviceType": "iPhone 14 Camera Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-15-camera-replacement-dubai": {
+    "title": "iPhone 15 Camera Replacement Dubai | OEM Module, Same Day",
+    "description": "iPhone 15 camera replacement in Dubai with OEM modules — 48MP main and 5× tetraprism zoom, lens glass and OIS fully restored in a dust-free lab. Book today.",
+    "keywords": "iphone 15 camera replacement in dubai, iphone 15 camera repair dubai, iphone 15 pro max camera replacement dubai, iphone 15 camera glass replacement dubai, iphone 15 camera repair cost dubai, iphone 15 tetraprism camera dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Camera Replacement",
+        "path": "/iphone-camera-replacement-dubai"
+      },
+      {
+        "name": "iPhone 15 Camera Replacement Dubai",
+        "path": "/iphone-15-camera-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 15 Camera Replacement Dubai",
+      "serviceType": "iPhone 15 Camera Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-16-camera-replacement-dubai": {
+    "title": "iPhone 16 Camera Replacement Dubai | 48MP OEM, Best Price",
+    "description": "iPhone 16 camera replacement in Dubai with OEM modules — 48MP Fusion and 5× telephoto with OIS restored, Camera Control kept. Best price, warrantied.",
+    "keywords": "iphone 16 camera replacement in dubai, iphone 16 camera repair dubai, iphone 16 pro max camera replacement dubai, iphone 16 camera glass replacement dubai, iphone 16 camera repair cost dubai, iphone 16 camera control repair dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Camera Replacement",
+        "path": "/iphone-camera-replacement-dubai"
+      },
+      {
+        "name": "iPhone 16 Camera Replacement Dubai",
+        "path": "/iphone-16-camera-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 16 Camera Replacement Dubai",
+      "serviceType": "iPhone 16 Camera Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-17-camera-replacement-dubai": {
+    "title": "iPhone 17 Camera Replacement Dubai | OEM Lens, Warranty",
+    "description": "iPhone 17 camera replacement in Dubai with OEM modules — Air and Pro Max up to 8× zoom, rear, front and lens glass rebuilt with OIS restored. Same-day service.",
+    "keywords": "iphone 17 camera replacement in dubai, iphone 17 camera repair dubai, iphone 17 pro max camera replacement dubai, iphone 17 air camera repair dubai, iphone 17 camera glass replacement dubai, iphone 17 camera repair cost dubai",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Camera Replacement",
+        "path": "/iphone-camera-replacement-dubai"
+      },
+      {
+        "name": "iPhone 17 Camera Replacement Dubai",
+        "path": "/iphone-17-camera-replacement-dubai"
+      }
+    ],
+    "service": {
+      "name": "iPhone 17 Camera Replacement Dubai",
+      "serviceType": "iPhone 17 Camera Replacement Dubai",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai"
+      }
+    }
+  },
+  "iphone-repair-dubai-marina": {
+    "title": "iPhone Repair Dubai Marina | 25-Min Doorstep, No Call-Out Fee",
+    "description": "iPhone repair in Dubai Marina & JBR — our lab van reaches your tower in about 25 minutes for screens, batteries and cameras. Original parts, no call-out fee.",
+    "keywords": "iphone repair dubai marina, iphone screen replacement dubai marina, iphone repair jbr dubai, iphone battery replacement dubai marina, mobile phone repair dubai marina, iphone repair near me dubai marina, phone repair jbr",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Dubai Marina",
+        "path": "/iphone-repair-dubai-marina"
+      }
+    ],
+    "service": {
+      "name": "iPhone Repair Dubai Marina",
+      "serviceType": "iPhone repair",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Dubai Marina, Dubai, UAE"
+      }
+    }
+  },
+  "iphone-repair-dubai-downtown": {
+    "title": "iPhone Repair Downtown Dubai | Office Doorstep, Same Day",
+    "description": "iPhone repair in Downtown Dubai, DIFC and Sheikh Zayed Road. Book a 30-minute slot and we fix your phone at your office with original parts. No call-out fee.",
+    "keywords": "iphone repair downtown dubai, iphone repair near burj khalifa, iphone screen replacement downtown dubai, iphone repair difc, iphone repair sheikh zayed road, mobile phone repair downtown dubai, iphone repair near me downtown",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Downtown Dubai",
+        "path": "/iphone-repair-dubai-downtown"
+      }
+    ],
+    "service": {
+      "name": "iPhone Repair Downtown Dubai",
+      "serviceType": "iPhone repair",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Downtown Dubai, Dubai, UAE"
+      }
+    }
+  },
+  "iphone-repair-dubai-palm": {
+    "title": "iPhone Repair Palm Jumeirah | Villa & Hotel Service, Same Day",
+    "description": "iPhone repair in Palm Jumeirah — Shoreline, the Fronds, Atlantis and Five. Screens, batteries and emergency salt-water recovery at your door. No call-out fee.",
+    "keywords": "iphone repair palm jumeirah, iphone screen replacement palm jumeirah, iphone water damage palm jumeirah, iphone repair atlantis dubai, mobile phone repair palm jumeirah, iphone repair near me palm jumeirah",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Palm Jumeirah",
+        "path": "/iphone-repair-dubai-palm"
+      }
+    ],
+    "service": {
+      "name": "iPhone Repair Palm Jumeirah",
+      "serviceType": "iPhone repair",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Palm Jumeirah, Dubai, UAE"
+      }
+    }
+  },
+  "iphone-repair-dubai-jumeirah": {
+    "title": "iPhone Repair Jumeirah Dubai | Villa Doorstep, Same Day",
+    "description": "iPhone repair in Jumeirah 1, 2 & 3 — we come to your villa and fix screens, batteries and cameras in the driveway in under 30 minutes. No call-out fee.",
+    "keywords": "iphone repair jumeirah, iphone repair jumeirah dubai, iphone screen replacement jumeirah, iphone repair umm suqeim dubai, iphone repair beach road dubai, mobile repair jumeirah dubai, iphone repair near me jumeirah",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Jumeirah Dubai",
+        "path": "/iphone-repair-dubai-jumeirah"
+      }
+    ],
+    "service": {
+      "name": "iPhone Repair Jumeirah Dubai",
+      "serviceType": "iPhone repair",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Jumeirah, Dubai, UAE"
+      }
+    }
+  },
+  "iphone-repair-dubai-jlt": {
+    "title": "iPhone Repair JLT Dubai | All 26 Clusters, 25-Min Arrival",
+    "description": "iPhone repair in JLT across all 26 clusters. We meet you in the podium parking and finish screens and batteries in 25 minutes. Original parts, DMCC invoicing.",
+    "keywords": "iphone repair jlt, iphone repair jumeirah lake towers, iphone screen replacement jlt dubai, iphone battery replacement jlt, mobile phone repair jlt dubai, iphone repair dmcc dubai, iphone repair near me jlt",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair JLT Dubai",
+        "path": "/iphone-repair-dubai-jlt"
+      }
+    ],
+    "service": {
+      "name": "iPhone Repair JLT Dubai",
+      "serviceType": "iPhone repair",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Jumeirah Lake Towers (JLT), Dubai, UAE"
+      }
+    }
+  },
+  "iphone-repair-dubai-business-bay": {
+    "title": "iPhone Repair Business Bay Dubai | Office Doorstep, Fast",
+    "description": "iPhone repair in Business Bay — screens, batteries, back glass and cameras fixed at your tower with original parts. Corporate invoicing and batch bookings.",
+    "keywords": "iphone repair business bay, iphone repair business bay dubai, iphone screen replacement business bay, iphone back glass replacement business bay, corporate iphone repair dubai, mobile phone repair business bay",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Business Bay Dubai",
+        "path": "/iphone-repair-dubai-business-bay"
+      }
+    ],
+    "service": {
+      "name": "iPhone Repair Business Bay Dubai",
+      "serviceType": "iPhone repair",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Business Bay, Dubai, UAE"
+      }
+    }
+  },
+  "iphone-repair-dubai-hills": {
+    "title": "iPhone Repair Dubai Hills Estate | Villa Doorstep, Same Day",
+    "description": "iPhone repair in Dubai Hills Estate — Sidra, Maple, Golf Place and Collective. Several family devices fixed in one visit with original parts. No call-out fee.",
+    "keywords": "iphone repair dubai hills, iphone repair dubai hills estate, iphone screen replacement dubai hills, iphone repair near dubai hills mall, iphone battery replacement dubai hills, mobile phone repair dubai hills",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Dubai Hills Estate",
+        "path": "/iphone-repair-dubai-hills"
+      }
+    ],
+    "service": {
+      "name": "iPhone Repair Dubai Hills Estate",
+      "serviceType": "iPhone repair",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Dubai Hills Estate, Dubai, UAE"
+      }
+    }
+  },
+  "iphone-repair-dubai-silicon-oasis": {
+    "title": "iPhone Repair Silicon Oasis Dubai | Affordable, Same Day",
+    "description": "iPhone repair in Silicon Oasis, Academic City and Nad Al Sheba — affordable doorstep service, a free 34-point diagnostic and three honest quality tiers.",
+    "keywords": "iphone repair silicon oasis, iphone repair dso dubai, iphone screen replacement silicon oasis, iphone repair academic city dubai, cheap iphone repair dubai, affordable iphone repair dubai, iphone repair near me silicon oasis",
+    "changefreq": "monthly",
+    "priority": 0.8,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "path": "/"
+      },
+      {
+        "name": "iPhone Repair Silicon Oasis Dubai",
+        "path": "/iphone-repair-dubai-silicon-oasis"
+      }
+    ],
+    "service": {
+      "name": "iPhone Repair Silicon Oasis Dubai",
+      "serviceType": "iPhone repair",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Dubai Silicon Oasis, Dubai, UAE"
+      }
+    }
+  }
+}

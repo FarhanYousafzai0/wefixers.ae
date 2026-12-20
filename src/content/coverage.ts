@@ -1,0 +1,105 @@
+import type { LocationId } from "@/lib/routes";
+
+/** An area with a `locationId` has its own landing page. */
+export type CoverageArea = { name: string; locationId?: LocationId };
+export type CoverageZone = { zone: string; blurb: string; areas: CoverageArea[] };
+
+export const coverageZones: CoverageZone[] = [
+  {
+    zone: "New Dubai / Marina Belt",
+    blurb: "Our home turf — the lab van is based in JBR, so this whole strip is a 20–30 minute call-out.",
+    areas: [
+      { name: "Dubai Marina", locationId: "marina" },
+      { name: "JBR", locationId: "marina" },
+      { name: "Jumeirah Lake Towers (JLT)", locationId: "jlt" },
+      { name: "Palm Jumeirah", locationId: "palm" },
+      { name: "Bluewaters Island" },
+      { name: "Emirates Hills" },
+      { name: "The Springs & The Meadows" },
+      { name: "The Greens & The Views" },
+      { name: "Al Furjan" },
+      { name: "Discovery Gardens" },
+      { name: "Jumeirah Islands" },
+      { name: "Dubai Media City" },
+      { name: "Dubai Internet City" },
+      { name: "Barsha Heights (TECOM)" },
+    ],
+  },
+  {
+    zone: "Downtown & Business Corridor",
+    blurb: "Office call-outs on a booked 30-minute slot, with corporate invoicing for company fleets.",
+    areas: [
+      { name: "Downtown Dubai", locationId: "downtown" },
+      { name: "Business Bay", locationId: "business-bay" },
+      { name: "DIFC", locationId: "downtown" },
+      { name: "Sheikh Zayed Road", locationId: "downtown" },
+      { name: "World Trade Centre" },
+      { name: "Za’abeel" },
+      { name: "Emirates Towers" },
+      { name: "Dubai Design District (d3)" },
+      { name: "City Walk" },
+      { name: "Al Wasl" },
+      { name: "Trade Centre 1 & 2" },
+    ],
+  },
+  {
+    zone: "Beach & Villa Communities",
+    blurb: "Driveway service for villas — we work from the van, so nothing needs to come inside.",
+    areas: [
+      { name: "Jumeirah 1, 2 & 3", locationId: "jumeirah" },
+      { name: "Umm Suqeim", locationId: "jumeirah" },
+      { name: "Al Manara", locationId: "jumeirah" },
+      { name: "Pearl Jumeira" },
+      { name: "La Mer" },
+      { name: "Al Safa" },
+      { name: "Al Sufouh" },
+      { name: "Al Barsha 1, 2 & 3" },
+      { name: "Jumeirah Golf Estates" },
+      { name: "Arabian Ranches" },
+      { name: "Dubai Hills Estate", locationId: "dubai-hills" },
+      { name: "Mudon" },
+      { name: "Damac Hills" },
+      { name: "Town Square" },
+    ],
+  },
+  {
+    zone: "Old Dubai & Deira Side",
+    blurb: "Same-day collection and return across the creek side, including the souk and office districts.",
+    areas: [
+      { name: "Deira" },
+      { name: "Bur Dubai" },
+      { name: "Al Karama" },
+      { name: "Al Rigga" },
+      { name: "Port Saeed" },
+      { name: "Al Nahda" },
+      { name: "Al Qusais" },
+      { name: "Mirdif" },
+      { name: "Festival City" },
+      { name: "Oud Metha" },
+      { name: "Jaddaf" },
+      { name: "Ras Al Khor" },
+    ],
+  },
+  {
+    zone: "Inland & Southern Dubai",
+    blurb: "Booked into morning and evening runs, so you get a fixed arrival window rather than a guess.",
+    areas: [
+      { name: "Dubai Silicon Oasis", locationId: "silicon-oasis" },
+      { name: "Academic City", locationId: "silicon-oasis" },
+      { name: "Nad Al Sheba", locationId: "silicon-oasis" },
+      { name: "Meydan" },
+      { name: "Al Quoz" },
+      { name: "Jumeirah Village Circle (JVC)" },
+      { name: "Jumeirah Village Triangle (JVT)" },
+      { name: "Motor City" },
+      { name: "Sports City" },
+      { name: "Studio City" },
+      { name: "Remraam" },
+      { name: "Dubai Investment Park" },
+      { name: "Dubai South & Expo City" },
+      { name: "Liwan / Queue Point" },
+    ],
+  },
+];
+
+export const coverageAreaCount = coverageZones.reduce((total, { areas }) => total + areas.length, 0);
