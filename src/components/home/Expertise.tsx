@@ -1,4 +1,4 @@
-import { ClipboardCheck, Layers, Shield, SlidersVertical, Sparkles, Thermometer, Wrench, Zap } from "lucide-react";
+import { ClipboardCheck, Layers, Shield, SlidersVertical, Sparkles, Thermometer, Wrench, Zap } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 
 const principles = [

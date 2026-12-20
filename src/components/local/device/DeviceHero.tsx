@@ -1,4 +1,4 @@
-import { ArrowLeft, CalendarCheck, Flame, MapPin, PhoneCall, ShieldCheck, Truck } from "lucide-react";
+import { ArrowLeft, CalendarCheck, Flame, MapPin, PhoneCall, ShieldCheck, Truck } from "@/components/ui/icons";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { telHref } from "@/config/site";

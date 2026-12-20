@@ -1,4 +1,4 @@
-import { Check, Cpu } from "lucide-react";
+import { Check, Cpu } from "@/components/ui/icons";
 
 export function PhoneMockup() {
   return (

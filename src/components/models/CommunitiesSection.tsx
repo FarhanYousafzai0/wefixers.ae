@@ -1,4 +1,4 @@
-import { Clock, MapPin } from "lucide-react";
+import { Clock, MapPin } from "@/components/ui/icons";
 import { BadgeHeading } from "./SectionHeadings";
 
 type District = { name: string; travelTime: string; areas: { name: string; landmark: string }[] };

@@ -1,15 +1,4 @@
-import {
-  Battery,
-  CalendarCheck,
-  Camera,
-  CircleCheck,
-  CircleQuestionMark,
-  Clock,
-  Droplets,
-  FileText,
-  Smartphone,
-  Sparkles,
-} from "lucide-react";
+import { Battery, CalendarCheck, Camera, CircleCheck, CircleQuestionMark, Clock, Droplets, FileText, Smartphone, Sparkles } from "@/components/ui/icons";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { bookingHref, pathFor } from "@/lib/routes";

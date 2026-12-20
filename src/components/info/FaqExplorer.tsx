@@ -1,6 +1,6 @@
 "use client";
 
-import { MessageCircleQuestionMark, Search } from "lucide-react";
+import { MessageCircleQuestionMark, Search } from "@/components/ui/icons";
 import { type ReactNode, useState } from "react";
 import { TopicIcon } from "@/components/ui/TopicIcon";
 import type { FaqCategory } from "@/content/faqs";

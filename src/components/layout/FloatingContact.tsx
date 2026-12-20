@@ -1,4 +1,4 @@
-import { CalendarCheck, PhoneCall } from "lucide-react";
+import { CalendarCheck, PhoneCall } from "@/components/ui/icons";
 import Link from "next/link";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { DEFAULT_WHATSAPP_MESSAGE, telHref, whatsappHref } from "@/config/site";

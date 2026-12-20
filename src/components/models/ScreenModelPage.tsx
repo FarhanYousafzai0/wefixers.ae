@@ -1,4 +1,4 @@
-import { Smartphone } from "lucide-react";
+import { Smartphone } from "@/components/ui/icons";
 import { notFound } from "next/navigation";
 import { WhyChooseUs } from "@/components/ui/WhyChooseUs";
 import { site } from "@/config/site";

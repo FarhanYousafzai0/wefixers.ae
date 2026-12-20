@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/ui/icons";
 import Link from "next/link";
 import type { ComponentType, ReactNode } from "react";
 
@@ -48,8 +48,9 @@ export function ButtonLink({ href, icon: Icon, arrow, newTab, prefetch, children
   const className = buttonClass(style);
 
   if (href.startsWith("/")) {
+    const samePage = /^\/[?#]/.test(href); // Homepage sections: nothing new to load from most entry points.
     return (
-      <Link href={href} prefetch={prefetch} className={className}>
+      <Link href={href} prefetch={samePage ? false : prefetch} className={className}>
         {content}
       </Link>
     );

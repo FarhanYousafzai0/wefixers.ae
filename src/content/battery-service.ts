@@ -1,4 +1,4 @@
-import { BatteryWarning, Gauge, Percent, Power, Thermometer, TrendingDown } from "lucide-react";
+import { BatteryWarning, Gauge, Percent, Power, Thermometer, TrendingDown } from "@/components/ui/icons";
 import type { IconCard, LocalTopic, PriceTier, SeriesSummary } from "@/components/services/hub/types";
 import type { Faq } from "@/components/ui/FaqList";
 

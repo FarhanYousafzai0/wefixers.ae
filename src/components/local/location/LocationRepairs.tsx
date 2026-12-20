@@ -1,4 +1,4 @@
-import { Battery, Camera, Clock, Droplets, Smartphone, TriangleAlert } from "lucide-react";
+import { Battery, Camera, Clock, Droplets, Smartphone, TriangleAlert } from "@/components/ui/icons";
 import Link from "next/link";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import type { LocationContent } from "@/content/locations";

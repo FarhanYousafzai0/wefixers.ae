@@ -1,4 +1,4 @@
-import { CalendarCheck, type LucideIcon, ShieldAlert } from "lucide-react";
+import { CalendarCheck, type IconComponent, ShieldAlert } from "@/components/ui/icons";
 import type { ReactNode } from "react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { bookingHref } from "@/lib/routes";
@@ -11,7 +11,7 @@ const PRICE_TONES: Record<PriceTier["tone"], string> = {
 };
 
 type ProfileProps = {
-  icon: LucideIcon;
+  icon: IconComponent;
   title: string;
   caption: string;
   spec: { label: string; value: string };
@@ -114,7 +114,7 @@ function QuoteCard({ heading, intro, tiers, leadTime, booking }: QuoteProps) {
 
 type Props = {
   series: SeriesSummary;
-  icon: LucideIcon;
+  icon: IconComponent;
   part: "Battery" | "Camera";
   /** What the customer books, e.g. "Battery Change". */
   job: string;

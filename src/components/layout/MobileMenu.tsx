@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarCheck, ChevronDown, Menu, PhoneCall, X } from "lucide-react";
+import { CalendarCheck, ChevronDown, Menu, PhoneCall, X } from "@/components/ui/icons";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { ButtonLink } from "@/components/ui/ButtonLink";

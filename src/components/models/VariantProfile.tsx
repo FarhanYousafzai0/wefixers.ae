@@ -1,9 +1,9 @@
-import { type LucideIcon, ShieldAlert } from "lucide-react";
+import { type IconComponent, ShieldAlert } from "@/components/ui/icons";
 
 type Spec = { label: string; value: string; wide?: boolean; highlight?: boolean };
 
 type Props = {
-  icon: LucideIcon;
+  icon: IconComponent;
   title: string;
   tagline: string;
   specs: Spec[];

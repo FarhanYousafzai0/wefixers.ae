@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/ui/icons";
 import Link from "next/link";
 import { BookingBanner } from "@/components/ui/BookingBanner";
 import { Eyebrow } from "@/components/ui/Eyebrow";

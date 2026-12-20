@@ -9,10 +9,11 @@ const FRAMES: Keyframe[] = [
 ];
 
 /**
- * Fades `.reveal` elements in as they scroll into view. Only elements below the
- * fold are touched, and only once this script runs, so content is never hidden
- * from visitors without JavaScript. Uses the Web Animations API to leave the
- * DOM that React hydrates unchanged.
+ * Fades `.reveal` elements in as they scroll into view. Elements already on
+ * screen are left alone, and nothing is hidden until this script runs, so
+ * content is never lost without JavaScript. The Web Animations API keeps the
+ * DOM that React hydrates unchanged, and the observer reports positions
+ * without forcing a layout.
  */
 export function ScrollReveal() {
   const pathname = usePathname();
@@ -20,39 +21,44 @@ export function ScrollReveal() {
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const pending = new Map<Element, Animation>();
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const { isIntersecting, target } of entries) {
-          const animation = pending.get(target);
-          if (!isIntersecting || !animation) continue;
-          observer.unobserve(target);
-          pending.delete(target);
-          animation.onfinish = () => animation.cancel();
-          animation.play();
-        }
-      },
-      { rootMargin: "0px 0px -6% 0px" },
-    );
+    const waiting = new Map<Element, Animation>();
 
-    for (const element of document.querySelectorAll("main .reveal")) {
-      const { top, height } = element.getBoundingClientRect();
-      if (height === 0 || top < window.innerHeight) continue;
-      const row = element.parentElement ? [...element.parentElement.children].indexOf(element) : 0;
+    const hide = (element: Element) => {
+      const position = Array.prototype.indexOf.call(element.parentElement?.children ?? [], element);
       const animation = element.animate(FRAMES, {
         duration: 550,
-        delay: (row % 4) * 80,
+        delay: (position % 4) * 80,
         easing: "cubic-bezier(0.22, 1, 0.36, 1)",
         fill: "both",
       });
       animation.pause();
-      pending.set(element, animation);
-      observer.observe(element);
-    }
+      waiting.set(element, animation);
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const { isIntersecting, target } of entries) {
+          if (!isIntersecting) {
+            if (!waiting.has(target)) hide(target);
+            continue;
+          }
+          observer.unobserve(target);
+          const animation = waiting.get(target);
+          if (!animation) continue;
+          waiting.delete(target);
+          animation.onfinish = () => animation.cancel();
+          animation.play();
+        }
+      },
+      // Start just before an element appears on screen, never after.
+      { rootMargin: "0px 0px 4% 0px" },
+    );
+
+    document.querySelectorAll("main .reveal").forEach((element) => observer.observe(element));
 
     return () => {
       observer.disconnect();
-      pending.forEach((animation) => animation.cancel());
+      waiting.forEach((animation) => animation.cancel());
     };
   }, [pathname]);
 

@@ -1,26 +1,7 @@
-import {
-  Battery,
-  Camera,
-  Cpu,
-  Droplets,
-  Fan,
-  HardDrive,
-  Keyboard,
-  type LucideIcon,
-  Monitor,
-  PencilLine,
-  Plug,
-  Power,
-  Search,
-  ShieldCheck,
-  Tablet,
-  Volume2,
-  Wrench,
-  Zap,
-} from "lucide-react";
+import { Battery, Camera, Cpu, Droplets, Fan, HardDrive, Keyboard, type IconComponent, Monitor, PencilLine, Plug, Power, Search, ShieldCheck, Tablet, Volume2, Wrench, Zap } from "@/components/ui/icons";
 import type { DeviceIconName } from "@/content/devices";
 
-const icons: Record<DeviceIconName, LucideIcon> = {
+const icons: Record<DeviceIconName, IconComponent> = {
   monitor: Monitor,
   battery: Battery,
   keyboard: Keyboard,

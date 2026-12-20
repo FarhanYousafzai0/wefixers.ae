@@ -1,8 +1,8 @@
-import { CircleCheck, CircleX, Info, type LucideIcon } from "lucide-react";
+import { CircleCheck, CircleX, Info, type IconComponent } from "@/components/ui/icons";
 import type { DeviceContent } from "@/content/devices";
 import { SectionIntro } from "./SectionIntro";
 
-type ScopeListProps = { title: string; items: string[]; Icon: LucideIcon; iconColor: string };
+type ScopeListProps = { title: string; items: string[]; Icon: IconComponent; iconColor: string };
 
 function ScopeList({ title, items, Icon, iconColor }: ScopeListProps) {
   return (

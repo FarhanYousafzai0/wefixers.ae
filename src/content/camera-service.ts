@@ -1,4 +1,4 @@
-import { Aperture, Camera, CameraOff, Focus, ShieldAlert, Sparkles, Video, ZoomIn } from "lucide-react";
+import { Aperture, Camera, CameraOff, Focus, ShieldAlert, Sparkles, Video, ZoomIn } from "@/components/ui/icons";
 import type { IconCard, LocalTopic, PriceTier, SeriesSummary } from "@/components/services/hub/types";
 import type { Faq } from "@/components/ui/FaqList";
 

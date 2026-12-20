@@ -1,4 +1,4 @@
-import { MapPin, Truck, Zap } from "lucide-react";
+import { MapPin, Truck, Zap } from "@/components/ui/icons";
 import { BadgeIntro } from "./SectionIntro";
 
 const options = [

@@ -1,4 +1,4 @@
-import { Building2, MapPin, MapPinCheck } from "lucide-react";
+import { Building2, MapPin, MapPinCheck } from "@/components/ui/icons";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Eyebrow } from "@/components/ui/Eyebrow";

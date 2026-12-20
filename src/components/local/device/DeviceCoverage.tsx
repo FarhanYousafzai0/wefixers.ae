@@ -1,4 +1,4 @@
-import { MapPin } from "lucide-react";
+import { MapPin } from "@/components/ui/icons";
 import Link from "next/link";
 import { coverageAreaCount, coverageZones } from "@/content/coverage";
 import { locationPath } from "@/lib/routes";

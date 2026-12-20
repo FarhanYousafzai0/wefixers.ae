@@ -1,4 +1,4 @@
-import { CalendarCheck, ShieldAlert, Smartphone } from "lucide-react";
+import { CalendarCheck, ShieldAlert, Smartphone } from "@/components/ui/icons";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { type Iphone13Variant, iphone13Variants } from "@/content/iphone13-screen";

@@ -1,4 +1,4 @@
-import { Quote, Smartphone } from "lucide-react";
+import { Quote, Smartphone } from "@/components/ui/icons";
 import Image from "next/image";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { type Review, reviews } from "@/content/reviews";

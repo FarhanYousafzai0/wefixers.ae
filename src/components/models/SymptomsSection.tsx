@@ -1,7 +1,7 @@
-import type { LucideIcon } from "lucide-react";
+import type { IconComponent } from "@/components/ui/icons";
 import { BadgeHeading } from "./SectionHeadings";
 
-export type IconCard = { icon: LucideIcon; title: string; description: string };
+export type IconCard = { icon: IconComponent; title: string; description: string };
 
 type Props = { badge: string; title: string; description: string; symptoms: IconCard[] };
 

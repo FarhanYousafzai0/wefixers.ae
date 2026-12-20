@@ -1,6 +1,6 @@
 "use client";
 
-import { Search } from "lucide-react";
+import { Search } from "@/components/ui/icons";
 import { type FormEvent, useRef, useState } from "react";
 import { buttonClass } from "@/components/ui/ButtonLink";
 import { commonSearches, enquiryHref } from "./repair-enquiry";

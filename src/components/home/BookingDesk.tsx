@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarCheck, ChevronRight } from "lucide-react";
+import { CalendarCheck, ChevronRight } from "@/components/ui/icons";
 import { useSearchParams } from "next/navigation";
 import { type ChangeEvent, type FormEvent, type ReactNode, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { buttonClass } from "@/components/ui/ButtonLink";

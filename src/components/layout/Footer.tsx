@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "@/components/ui/icons";
 import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 import { mailHref, site, telHref, whatsappHref } from "@/config/site";

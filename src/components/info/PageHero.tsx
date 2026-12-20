@@ -1,4 +1,4 @@
-import { ArrowLeft, Flame } from "lucide-react";
+import { ArrowLeft, Flame } from "@/components/ui/icons";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { pathFor } from "@/lib/routes";

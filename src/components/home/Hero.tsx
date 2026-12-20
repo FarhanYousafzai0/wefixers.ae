@@ -1,4 +1,4 @@
-import { Award, Clock, MapPin, Search, Shield, Truck } from "lucide-react";
+import { Award, Clock, MapPin, Search, Shield, Truck } from "@/components/ui/icons";
 import Image from "next/image";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { bookingHref } from "@/lib/routes";

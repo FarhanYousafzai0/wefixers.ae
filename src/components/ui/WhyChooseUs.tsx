@@ -1,4 +1,4 @@
-import { Cpu, MapPin, Scale, ShieldCheck, UserCheck, Zap } from "lucide-react";
+import { Cpu, MapPin, Scale, ShieldCheck, UserCheck, Zap } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { CardCarousel } from "./CardCarousel";
 

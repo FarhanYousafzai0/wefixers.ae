@@ -1,8 +1,8 @@
-import { CircleCheck, CircleX, Info, type LucideIcon } from "lucide-react";
+import { CircleCheck, CircleX, Info, type IconComponent } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import type { Specialist } from "@/content/specialists";
 
-type ScopeListProps = { title: string; items: string[]; icon: LucideIcon; iconColor: string };
+type ScopeListProps = { title: string; items: string[]; icon: IconComponent; iconColor: string };
 
 function ScopeList({ title, items, icon: Icon, iconColor }: ScopeListProps) {
   return (

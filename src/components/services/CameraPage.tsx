@@ -1,4 +1,4 @@
-import { Aperture, Camera, Focus, ZoomIn } from "lucide-react";
+import { Aperture, Camera, Focus, ZoomIn } from "@/components/ui/icons";
 import { WhyChooseUs } from "@/components/ui/WhyChooseUs";
 import { site } from "@/config/site";
 import {

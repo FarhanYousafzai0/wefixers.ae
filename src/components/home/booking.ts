@@ -69,8 +69,10 @@ export function modelForService(service: string): string | undefined {
   return models.filter((model) => service.includes(model)).sort((a, b) => b.length - a.length)[0];
 }
 
-/** Today in Dubai as YYYY-MM-DD, the format date inputs use. */
-export const todayInDubai = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Dubai" }).format(new Date());
+const DUBAI_UTC_OFFSET_MS = 4 * 60 * 60 * 1000;
+
+/** Today as YYYY-MM-DD. Dubai has no daylight saving, so a fixed offset avoids loading Intl time-zone data (slow on phones). */
+export const todayInDubai = () => new Date(Date.now() + DUBAI_UTC_OFFSET_MS).toISOString().slice(0, 10);
 
 export function validateBooking(values: BookingValues): BookingErrors {
   const errors: BookingErrors = {};

@@ -1,4 +1,4 @@
-import { CalendarCheck, CircleCheck, Zap } from "lucide-react";
+import { CalendarCheck, CircleCheck, Zap } from "@/components/ui/icons";
 import { whatsappHref } from "@/config/site";
 import { ButtonLink } from "./ButtonLink";
 import { WhatsAppIcon } from "./WhatsAppIcon";

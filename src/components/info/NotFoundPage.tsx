@@ -1,4 +1,4 @@
-import { Battery, Camera, Droplets, House, Laptop, MapPin, PhoneCall, Search, Smartphone, Tablet } from "lucide-react";
+import { Battery, Camera, Droplets, House, Laptop, MapPin, PhoneCall, Search, Smartphone, Tablet } from "@/components/ui/icons";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { site, telHref } from "@/config/site";

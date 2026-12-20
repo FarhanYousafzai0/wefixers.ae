@@ -1,4 +1,4 @@
-import { Clock, MapPin } from "lucide-react";
+import { Clock, MapPin } from "@/components/ui/icons";
 import { BadgeIntro } from "./SectionIntro";
 
 const districts = [

@@ -1,4 +1,4 @@
-import { Battery, BatteryCharging } from "lucide-react";
+import { Battery, BatteryCharging } from "@/components/ui/icons";
 import { WhyChooseUs } from "@/components/ui/WhyChooseUs";
 import { site } from "@/config/site";
 import {

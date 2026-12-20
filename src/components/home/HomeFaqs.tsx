@@ -1,4 +1,4 @@
-import { ChevronDown } from "lucide-react";
+import { ChevronDown } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { whatsappHref } from "@/config/site";

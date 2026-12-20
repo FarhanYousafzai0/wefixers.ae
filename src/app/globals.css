@@ -122,6 +122,17 @@
 }
 
 @layer components {
+  /* Stroke style shared by every icon in components/ui/icons.tsx. */
+  .icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
   [role="tabpanel"] {
     animation: rise-in 0.35s ease-out;
   }

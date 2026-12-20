@@ -1,4 +1,4 @@
-import { CalendarCheck, MapPin, PhoneCall, Search, ShieldCheck } from "lucide-react";
+import { CalendarCheck, MapPin, PhoneCall, Search, ShieldCheck } from "@/components/ui/icons";
 import { BackHomeLink, HeroBadge, PageHero } from "@/components/info/PageHero";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { telHref } from "@/config/site";

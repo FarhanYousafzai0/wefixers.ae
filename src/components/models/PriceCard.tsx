@@ -1,4 +1,4 @@
-import { CalendarCheck } from "lucide-react";
+import { CalendarCheck } from "@/components/ui/icons";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { bookingHref } from "@/lib/routes";
 

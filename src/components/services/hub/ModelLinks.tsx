@@ -1,4 +1,4 @@
-import { BatteryCharging, Camera } from "lucide-react";
+import { BatteryCharging, Camera } from "@/components/ui/icons";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { MODEL_IDS, modelPath } from "@/lib/routes";

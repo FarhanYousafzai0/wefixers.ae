@@ -1,4 +1,4 @@
-import { Aperture, Camera, CameraOff, Focus, ShieldAlert, Sparkles, Video, ZoomIn } from "lucide-react";
+import { Aperture, Camera, CameraOff, Focus, ShieldAlert, Sparkles, Video, ZoomIn } from "@/components/ui/icons";
 import { WhyChooseUs } from "@/components/ui/WhyChooseUs";
 import { site } from "@/config/site";
 import { cameraModels, type CameraVariant } from "@/content/camera-models";

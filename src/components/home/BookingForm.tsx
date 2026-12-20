@@ -1,4 +1,4 @@
-import { CalendarDays, Clock, Mail, MapPin, MessageSquare, PhoneCall } from "lucide-react";
+import { CalendarDays, Clock, Mail, MapPin, MessageSquare, PhoneCall } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { ServiceCenterCard } from "@/components/ui/ServiceCenterCard";
 import { site, telHref, whatsappHref } from "@/config/site";

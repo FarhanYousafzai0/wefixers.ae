@@ -1,7 +1,7 @@
-import type { LucideIcon } from "lucide-react";
+import type { IconComponent } from "@/components/ui/icons";
 
 export interface IconCard {
-  icon: LucideIcon;
+  icon: IconComponent;
   title: string;
   desc: string;
 }

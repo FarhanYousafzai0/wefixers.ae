@@ -1,4 +1,4 @@
-import { Activity, BookmarkCheck, CircleCheck, Cpu, Glasses, ShieldCheck, Zap } from "lucide-react";
+import { Activity, BookmarkCheck, CircleCheck, Cpu, Glasses, ShieldCheck, Zap } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { GuidelineTabs } from "./GuidelineTabs";
 

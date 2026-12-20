@@ -1,4 +1,4 @@
-import { MapPin } from "lucide-react";
+import { MapPin } from "@/components/ui/icons";
 import Link from "next/link";
 import { type NavEntry, navigation } from "./nav-data";
 

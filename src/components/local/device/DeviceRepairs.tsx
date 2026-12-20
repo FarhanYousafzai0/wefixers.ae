@@ -1,4 +1,4 @@
-import { Clock } from "lucide-react";
+import { Clock } from "@/components/ui/icons";
 import type { DeviceContent } from "@/content/devices";
 import { DeviceIcon } from "./DeviceIcon";
 import { SectionIntro } from "./SectionIntro";

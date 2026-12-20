@@ -1,6 +1,6 @@
 "use client";
 
-import { Smartphone } from "lucide-react";
+import { Smartphone } from "@/components/ui/icons";
 import { type KeyboardEvent, type ReactNode, useId, useRef, useState } from "react";
 
 type Props = {

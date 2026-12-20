@@ -1,4 +1,4 @@
-import { CalendarCheck, PhoneCall, ShieldCheck } from "lucide-react";
+import { CalendarCheck, PhoneCall, ShieldCheck } from "@/components/ui/icons";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { site, telHref } from "@/config/site";
 import { bookingHref } from "@/lib/routes";

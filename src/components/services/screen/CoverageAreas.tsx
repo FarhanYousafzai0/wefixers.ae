@@ -1,4 +1,4 @@
-import { Clock, MapPin } from "lucide-react";
+import { Clock, MapPin } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { coverageAreas } from "@/content/iphone13-screen";
 

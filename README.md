@@ -18,6 +18,7 @@ npm run build && npm start
 | Page text and FAQs | `src/content/` |
 | SEO titles and descriptions | `src/content/seo-meta.json` |
 | Customer reviews | `src/content/reviews.ts` (the section shows once it has entries) |
+| Icons | `scripts/icons.json`, then `npm run icons` |
 | Logo | `src/components/ui/Logo.tsx` and `public/favicon.svg` |
 
 The build plan and decisions are in `docs/EXECUTION-PLAN.md`.

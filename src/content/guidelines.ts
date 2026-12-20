@@ -1,8 +1,8 @@
-import { Award, Cpu, Gauge, Layers, Microscope, ScanLine, Thermometer, Wind, type LucideIcon } from "lucide-react";
+import { Award, Cpu, Gauge, Layers, Microscope, ScanLine, Thermometer, Wind, type IconComponent } from "@/components/ui/icons";
 import type { ProcessStep } from "@/components/info/ProcessStepper";
 
 export interface IconCard {
-  icon: LucideIcon;
+  icon: IconComponent;
   title: string;
   desc: string;
 }

@@ -1,4 +1,4 @@
-import { BatteryCharging, Camera, Smartphone } from "lucide-react";
+import { BatteryCharging, Camera, Smartphone } from "@/components/ui/icons";
 import { BookingBanner } from "@/components/ui/BookingBanner";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Eyebrow } from "@/components/ui/Eyebrow";

@@ -1,23 +1,8 @@
-import {
-  Battery,
-  Cpu,
-  Droplets,
-  Gauge,
-  type LucideIcon,
-  Microscope,
-  Power,
-  Search,
-  ShieldCheck,
-  Sparkles,
-  Thermometer,
-  Waves,
-  Wrench,
-  Zap,
-} from "lucide-react";
+import { Battery, Cpu, Droplets, Gauge, type IconComponent, Microscope, Power, Search, ShieldCheck, Sparkles, Thermometer, Waves, Wrench, Zap } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import type { Symptom, SymptomIcon } from "@/content/specialists";
 
-const icons: Record<SymptomIcon, LucideIcon> = {
+const icons: Record<SymptomIcon, IconComponent> = {
   battery: Battery,
   cpu: Cpu,
   droplets: Droplets,

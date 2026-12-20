@@ -1,4 +1,4 @@
-import { Award, CircleCheck, ShieldCheck, Wind } from "lucide-react";
+import { Award, CircleCheck, ShieldCheck, Wind } from "@/components/ui/icons";
 import { nonNegotiables } from "@/content/guidelines";
 import { BackHomeLink, HeroBadge, PageHero } from "../PageHero";
 

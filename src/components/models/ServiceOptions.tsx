@@ -1,4 +1,4 @@
-import { type LucideIcon, MapPin, Truck, Zap } from "lucide-react";
+import { type IconComponent, MapPin, Truck, Zap } from "@/components/ui/icons";
 import { BadgeHeading } from "./SectionHeadings";
 
 type Props = {
@@ -12,7 +12,7 @@ type Props = {
 };
 
 type Option = {
-  icon: LucideIcon;
+  icon: IconComponent;
   accent: keyof typeof accents;
   eyebrow: string;
   title: string;

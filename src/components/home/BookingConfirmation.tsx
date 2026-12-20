@@ -1,4 +1,4 @@
-import { CircleCheckBig } from "lucide-react";
+import { CircleCheckBig } from "@/components/ui/icons";
 import type { BookingValues } from "./booking";
 
 export type SubmittedBooking = BookingValues & { ticketId: string; href: string };

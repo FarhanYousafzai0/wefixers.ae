@@ -1,4 +1,4 @@
-import { CircleCheck, Smartphone, Tag } from "lucide-react";
+import { CircleCheck, Smartphone, Tag } from "@/components/ui/icons";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Eyebrow } from "@/components/ui/Eyebrow";

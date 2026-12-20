@@ -1,29 +1,7 @@
-import {
-  Activity,
-  BadgeCheck,
-  BatteryCharging,
-  Camera,
-  CircleQuestionMark,
-  ClipboardCheck,
-  Droplets,
-  GraduationCap,
-  Laptop,
-  type LucideIcon,
-  MapPin,
-  Microscope,
-  PlugZap,
-  ShieldCheck,
-  SlidersHorizontal,
-  Smartphone,
-  Tablet,
-  Tag,
-  Truck,
-  Wrench,
-  Zap,
-} from "lucide-react";
+import { Activity, BadgeCheck, BatteryCharging, Camera, CircleQuestionMark, ClipboardCheck, Droplets, GraduationCap, Laptop, type IconComponent, MapPin, Microscope, PlugZap, ShieldCheck, SlidersHorizontal, Smartphone, Tablet, Tag, Truck, Wrench, Zap } from "@/components/ui/icons";
 
 /** First match wins, so specific subjects come before general ones. */
-const TOPICS: [RegExp, LucideIcon][] = [
+const TOPICS: [RegExp, IconComponent][] = [
   [/faq|quer(y|ies)|question|answer/i, CircleQuestionMark],
   [/you need|signs|symptom|turning on|not turn|dead|boot/i, Activity],
   [/camera|lens/i, Camera],

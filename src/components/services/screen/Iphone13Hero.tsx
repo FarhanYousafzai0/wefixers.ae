@@ -1,4 +1,4 @@
-import { CircleCheck, Clock, Flame, MapPin, ShieldCheck } from "lucide-react";
+import { CircleCheck, Clock, Flame, MapPin, ShieldCheck } from "@/components/ui/icons";
 import { qualityCheckpoints } from "@/content/iphone13-screen";
 
 export function Iphone13Hero() {

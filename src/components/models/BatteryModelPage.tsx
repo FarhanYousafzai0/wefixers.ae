@@ -1,4 +1,4 @@
-import { Battery, BatteryCharging, BatteryWarning, Gauge, Percent, Power, Thermometer, TrendingDown } from "lucide-react";
+import { Battery, BatteryCharging, BatteryWarning, Gauge, Percent, Power, Thermometer, TrendingDown } from "@/components/ui/icons";
 import { WhyChooseUs } from "@/components/ui/WhyChooseUs";
 import { site } from "@/config/site";
 import { batteryModels, type BatteryVariant } from "@/content/battery-models";

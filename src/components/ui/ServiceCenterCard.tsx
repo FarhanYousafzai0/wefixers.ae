@@ -1,4 +1,4 @@
-import { MapPinned } from "lucide-react";
+import { MapPinned } from "@/components/ui/icons";
 import { mapsEmbedSrc, mapsHref, site } from "@/config/site";
 
 /** Address and map card. `wide` matches the homepage, the default matches the service pages. */

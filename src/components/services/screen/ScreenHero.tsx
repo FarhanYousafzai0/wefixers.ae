@@ -1,4 +1,4 @@
-import { CalendarCheck, Clock, Cpu, ShieldCheck, Tag, Zap } from "lucide-react";
+import { CalendarCheck, Clock, Cpu, ShieldCheck, Tag, Zap } from "@/components/ui/icons";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { bookingHref } from "@/lib/routes";

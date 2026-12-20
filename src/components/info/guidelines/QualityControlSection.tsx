@@ -1,4 +1,4 @@
-import { BatteryWarning, ClipboardCheck, Lock } from "lucide-react";
+import { BatteryWarning, ClipboardCheck, Lock } from "@/components/ui/icons";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { verificationChecks } from "@/content/guidelines";
 

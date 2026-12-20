@@ -1,4 +1,4 @@
-import { CircleCheck, Clock, Flame, MapPin, ShieldCheck } from "lucide-react";
+import { CircleCheck, Clock, Flame, MapPin, ShieldCheck } from "@/components/ui/icons";
 import type { ReactNode } from "react";
 
 type HeroProps = { badge: string; title: string; intro: string; turnaround: string; children: ReactNode };
