@@ -13,7 +13,7 @@ type Props = {
 
 export function ModelHero({ content, service, turnaround, assurance, children }: Props) {
   return (
-    <div className="bg-slate-900 text-white py-28 sm:py-36 md:py-40 relative overflow-hidden">
+    <div className="bg-slate-900 text-white pt-24 pb-14 sm:py-32 md:py-40 relative overflow-hidden">
       <div className="absolute inset-0 bg-blue-600/5 pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -31,18 +31,20 @@ export function ModelHero({ content, service, turnaround, assurance, children }:
               <span className="flex items-center gap-1">
                 <MapPin className="w-3.5 h-3.5 text-blue-500" /> Dubai-Wide Coverage
               </span>
-              <span className="text-slate-500/40">|</span>
+              <span className="hidden sm:inline text-slate-500/40">|</span>
               <span className="flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5 text-blue-500" /> {turnaround}
               </span>
-              <span className="text-slate-500/40">|</span>
+              <span className="hidden sm:inline text-slate-500/40">|</span>
               <span className="flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" /> {assurance}
               </span>
             </div>
           </div>
           <div className="lg:col-span-4">
-            <div className="bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">{children}</div>
+            <div className="hero-in bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
+              {children}
+            </div>
           </div>
         </div>
       </div>

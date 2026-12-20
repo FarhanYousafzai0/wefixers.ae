@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 
 /** Switches to the compact, elevated header once the page has scrolled. */
 export function HeaderShell({ children }: { children: ReactNode }) {

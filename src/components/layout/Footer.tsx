@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
+import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 import { mailHref, site, telHref, whatsappHref } from "@/config/site";
 import { bookingHref, pathFor } from "@/lib/routes";
@@ -33,7 +33,11 @@ function LinkColumn({ title, links }: { title: string; links: FooterLink[] }) {
       <ul className="space-y-2 text-xs">
         {links.map(([name, href]) => (
           <li key={href}>
-            <Link href={href} prefetch={false} className="hover:text-blue-600 transition-colors text-gray-500 font-bold inline-block">
+            <Link
+              href={href}
+              prefetch={false}
+              className="hover:text-blue-600 transition-colors text-gray-500 font-bold inline-block"
+            >
               {name}
             </Link>
           </li>
@@ -45,17 +49,20 @@ function LinkColumn({ title, links }: { title: string; links: FooterLink[] }) {
 
 export function Footer() {
   return (
-    <footer className="bg-white border-t border-gray-200 pt-12 pb-10 text-left text-gray-500">
+    <footer className="bg-white border-t border-gray-200 pt-12 pb-28 md:pb-10 text-left text-gray-500">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-10 border-b border-gray-200">
           <div className="lg:col-span-4 space-y-4">
             <Logo id="logo-footer" />
             <p className="text-xs text-gray-500 leading-relaxed max-w-sm">
-              Dubai&apos;s premium mobile hardware laboratory. Specialist technicians restoring TrueTone, premium OLED, OEM back glass,
-              and original battery health profiles under medical cleanroom standards.
+              Dubai&apos;s premium mobile hardware laboratory. Specialist technicians restoring TrueTone, premium OLED, OEM back
+              glass, and original battery health profiles under medical cleanroom standards.
             </p>
             <div className="space-y-2 text-xs text-gray-500">
-              <a href={telHref} className="flex items-center gap-2 font-black text-gray-900 hover:text-blue-600 transition-colors">
+              <a
+                href={telHref}
+                className="flex items-center gap-2 font-black text-gray-900 hover:text-blue-600 transition-colors"
+              >
                 <Phone className="w-3.5 h-3.5 text-blue-600" />
                 {site.phone.display}
               </a>

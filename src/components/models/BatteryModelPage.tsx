@@ -9,7 +9,7 @@ import { HeroCardHeader, HeroChecklist, ModelHero } from "./ModelHero";
 import { PriceCard, type PriceTier } from "./PriceCard";
 import { SeoSection } from "./SeoSection";
 import { ServiceOptions } from "./ServiceOptions";
-import { SymptomsSection, type IconCard } from "./SymptomsSection";
+import { type IconCard, SymptomsSection } from "./SymptomsSection";
 import { VariantProfile } from "./VariantProfile";
 import { VariantSection } from "./VariantSection";
 

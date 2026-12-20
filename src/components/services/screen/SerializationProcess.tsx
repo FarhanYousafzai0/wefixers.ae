@@ -30,14 +30,16 @@ export function SerializationProcess() {
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">Our Advanced Screen Serialization Process</h2>
           <p className="text-sm text-slate-400 leading-relaxed">
-            When most local shops swap an iPhone display, the built-in TrueTone sensor disables and you receive an &quot;Important Display
-            Message&quot; warning. Here is how we bypass and solve this with clinical engineering.
+            When most local shops swap an iPhone display, the built-in TrueTone sensor disables and you receive an &quot;Important
+            Display Message&quot; warning. Here is how we bypass and solve this with clinical engineering.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
           {serializationSteps.map(({ badgeClass, title, description }, index) => (
             <div key={title} className="bg-white/5 border border-white/10 p-6 rounded-xl space-y-3">
-              <div className={`w-9 h-9 border rounded-md flex items-center justify-center font-black ${badgeClass}`}>{index + 1}</div>
+              <div className={`w-9 h-9 border rounded-md flex items-center justify-center font-black ${badgeClass}`}>
+                {index + 1}
+              </div>
               <h4 className="font-black text-white text-sm">{title}</h4>
               <p className="text-xs text-slate-400 leading-relaxed">{description}</p>
             </div>

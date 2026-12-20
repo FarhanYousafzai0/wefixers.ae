@@ -14,9 +14,9 @@ export function SymptomsSection({ badge, title, description, symptoms }: Props) 
           {symptoms.map(({ icon: Icon, ...symptom }) => (
             <div
               key={symptom.title}
-              className="bg-slate-50 border border-gray-200 rounded-2xl p-6 space-y-3 hover:border-blue-500/40 transition-colors shadow-2xs"
+              className="bg-slate-50 border border-gray-200 rounded-2xl p-6 space-y-3 card reveal shadow-2xs"
             >
-              <div className="h-12 w-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100">
+              <div className="card-icon h-12 w-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100">
                 <Icon className="w-6 h-6" />
               </div>
               <h3 className="font-black text-gray-900 text-base tracking-tight font-sans">{symptom.title}</h3>

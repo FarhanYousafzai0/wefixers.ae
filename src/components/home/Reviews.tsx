@@ -1,6 +1,7 @@
 import { Quote, Smartphone } from "lucide-react";
 import Image from "next/image";
-import { reviews, type Review } from "@/content/reviews";
+import { Eyebrow } from "@/components/ui/Eyebrow";
+import { type Review, reviews } from "@/content/reviews";
 
 /** Two identical tracks slide left by exactly one track width, so the loop has no visible seam. */
 const MARQUEE_CSS = "@keyframes reviews-marquee { to { transform: translateX(-100%); } }";
@@ -13,7 +14,7 @@ export function Reviews() {
       <style>{MARQUEE_CSS}</style>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-left mb-10 space-y-2">
-          <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">Customer Reviews</span>
+          <Eyebrow>Customer Reviews</Eyebrow>
           <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">What Our Customers Say</h2>
         </div>
       </div>
@@ -61,14 +62,14 @@ function ReviewCard({ review }: { review: Review }) {
           ) : (
             <span
               aria-hidden="true"
-              className="w-9 h-9 rounded-md border border-white bg-blue-50 text-blue-600 shadow-xs shrink-0 flex items-center justify-center text-xs font-black uppercase"
+              className="card-icon w-9 h-9 rounded-md border border-white bg-blue-50 text-blue-600 shadow-xs shrink-0 flex items-center justify-center text-xs font-black uppercase"
             >
               {review.name.charAt(0)}
             </span>
           )}
           <div>
             <h3 className="font-black text-gray-900 text-xs">{review.name}</h3>
-            <p className="text-[10px] font-black text-gray-400 uppercase tracking-wider">📍 {review.location}</p>
+            <p className="text-[10px] font-black text-gray-400 uppercase tracking-wider">{review.location}</p>
           </div>
         </div>
         <div className="inline-flex items-center gap-1.5 mb-3 text-[11px] bg-white border border-gray-200 px-2.5 py-0.5 rounded-md text-gray-700 font-black tracking-tight">

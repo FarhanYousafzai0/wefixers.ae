@@ -1,7 +1,8 @@
+import { BookingBanner } from "@/components/ui/BookingBanner";
 import { screenFaqs } from "@/content/screen-service";
+import { bookingHref } from "@/lib/routes";
 import { PriceGuide } from "./screen/PriceGuide";
 import { QualityTiers } from "./screen/QualityTiers";
-import { RepairCta } from "./screen/RepairCta";
 import { RepairFaqs } from "./screen/RepairFaqs";
 import { RepairProcess } from "./screen/RepairProcess";
 import { ScreenHero } from "./screen/ScreenHero";
@@ -16,10 +17,11 @@ export function ScreenPage() {
       <PriceGuide />
       <RepairProcess />
       <RepairFaqs title="Screen Repair Queries & Expert Answers" faqs={screenFaqs} name="screen-faqs" className="mb-16" />
-      <RepairCta
+      <BookingBanner
         title="Ready to restore your original display?"
         description="Book your screen replacement in under 60 seconds. Our custom-fitted mobile workshop vehicles dispatch immediately across Jumeirah, Dubai Marina, Downtown, Palm Jumeirah, and JLT."
-        service="Premium Screen Replacement"
+        bookHref={bookingHref("Premium Screen Replacement")}
+        className=""
       />
     </div>
   );

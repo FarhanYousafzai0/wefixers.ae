@@ -1,5 +1,6 @@
-import { Clock, Cpu, ShieldCheck, Zap } from "lucide-react";
-import Link from "next/link";
+import { CalendarCheck, Clock, Cpu, ShieldCheck, Tag, Zap } from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
+import { Eyebrow } from "@/components/ui/Eyebrow";
 import { bookingHref } from "@/lib/routes";
 import { PhoneMockup } from "./PhoneMockup";
 
@@ -18,16 +19,14 @@ export function ScreenHero() {
         <div className="absolute -bottom-10 -left-10 w-[300px] h-[300px] bg-indigo-600/5 rounded-full blur-2xl -z-10" />
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-7 text-left space-y-4">
-            <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase bg-blue-50 border border-blue-100 px-3 py-1 rounded-md inline-block">
-              Surgical Hardware Engineering
-            </span>
+            <Eyebrow pill>Surgical Hardware Engineering</Eyebrow>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 tracking-tight leading-none">
               iPhone Screen Replacement Service
             </h1>
             <p className="text-sm sm:text-base text-gray-600 max-w-2xl leading-relaxed">
-              Restore absolute pristine display quality in under 30 minutes. We provide surgical-grade glass and OLED replacements at your
-              location in Dubai or our central laboratory, completely preserving TrueTone calibration, Face ID biometric arrays, and factory
-              IP68 liquid seals.
+              Restore absolute pristine display quality in under 30 minutes. We provide surgical-grade glass and OLED replacements
+              at your location in Dubai or our central laboratory, completely preserving TrueTone calibration, Face ID biometric
+              arrays, and factory IP68 liquid seals.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
               {highlights.map(({ icon, label, value }) => (
@@ -40,19 +39,13 @@ export function ScreenHero() {
                 </div>
               ))}
             </div>
-            <div className="flex flex-wrap gap-3 pt-3">
-              <Link
-                href={bookingHref("Premium Screen Replacement")}
-                className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-md shadow-xs transition-colors cursor-pointer border border-blue-600"
-              >
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-4">
+              <ButtonLink href={bookingHref("Premium Screen Replacement")} icon={CalendarCheck} arrow>
                 Book Screen Replacement
-              </Link>
-              <a
-                href="#pricing-calculator"
-                className="px-6 py-3 bg-white hover:bg-slate-50 text-gray-700 font-black text-xs uppercase tracking-wider rounded-md border border-gray-200 transition-colors inline-block text-center"
-              >
+              </ButtonLink>
+              <ButtonLink href="#pricing-calculator" variant="outline" icon={Tag}>
                 View Dubai Price Matrix
-              </a>
+              </ButtonLink>
             </div>
           </div>
           <div className="lg:col-span-5 relative flex justify-center">

@@ -1,4 +1,4 @@
-import { ShieldAlert, type LucideIcon } from "lucide-react";
+import { type LucideIcon, ShieldAlert } from "lucide-react";
 
 type Spec = { label: string; value: string; wide?: boolean; highlight?: boolean };
 

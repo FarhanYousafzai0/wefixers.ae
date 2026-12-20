@@ -13,9 +13,9 @@ export function DeviceServices({ device }: { device: DeviceContent }) {
         {device.services.map((service) => (
           <div
             key={service.title}
-            className="bg-white border border-gray-200 rounded-2xl p-5 sm:p-6 space-y-3 hover:border-blue-500/40 transition-colors shadow-xs flex flex-col"
+            className="bg-white border border-gray-200 rounded-2xl p-5 sm:p-6 space-y-3 card reveal shadow-xs flex flex-col"
           >
-            <div className="h-11 w-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100 shrink-0">
+            <div className="card-icon h-11 w-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100 shrink-0">
               <DeviceIcon name={service.icon} />
             </div>
             <h3 className="font-black text-gray-900 text-sm tracking-tight">{service.title}</h3>
@@ -90,11 +90,8 @@ export function DeviceFaults({ device }: { device: DeviceContent }) {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
           {device.faults.map((fault) => (
-            <div
-              key={fault.title}
-              className="bg-white/5 border border-white/10 rounded-2xl p-5 sm:p-6 space-y-3 hover:border-blue-500/40 transition-colors"
-            >
-              <div className="h-10 w-10 rounded-xl bg-blue-600/20 border border-blue-500/20 text-blue-400 flex items-center justify-center">
+            <div key={fault.title} className="bg-white/5 border border-white/10 rounded-2xl p-5 sm:p-6 space-y-3 card reveal">
+              <div className="card-icon h-10 w-10 rounded-xl bg-blue-600/20 border border-blue-500/20 text-blue-400 flex items-center justify-center">
                 <DeviceIcon name={fault.icon} />
               </div>
               <h3 className="font-black text-white text-sm tracking-tight">{fault.title}</h3>

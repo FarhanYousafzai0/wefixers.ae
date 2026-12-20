@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { type KeyboardEvent, type ReactNode, useRef, useState } from "react";
 
 export type TabItem = { id: string; label: ReactNode; panel: ReactNode };
 

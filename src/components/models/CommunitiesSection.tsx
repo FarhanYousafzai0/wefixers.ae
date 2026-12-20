@@ -1,3 +1,4 @@
+import { Clock, MapPin } from "lucide-react";
 import { BadgeHeading } from "./SectionHeadings";
 
 type District = { name: string; travelTime: string; areas: { name: string; landmark: string }[] };
@@ -53,9 +54,9 @@ export function CommunitiesSection({ description, landmarks = {} }: Props) {
         />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {districts.map((district) => (
-            <div key={district.name} className="space-y-4 bg-[#fafbfc] p-6 rounded-xl border border-gray-200/60 shadow-2xs">
+            <div key={district.name} className="card reveal space-y-4 bg-[#fafbfc] p-6 rounded-xl border border-gray-200/60">
               <div className="flex items-center gap-2 pb-2 border-b border-gray-200/60">
-                <div className="h-2.5 w-2.5 rounded-full bg-blue-600" />
+                <MapPin className="w-4 h-4 text-blue-600 shrink-0" />
                 <h3 className="font-black text-gray-900 text-sm tracking-tight font-sans">{district.name}</h3>
               </div>
               <ul className="space-y-2.5 text-xs text-gray-600 font-sans font-medium">
@@ -69,8 +70,9 @@ export function CommunitiesSection({ description, landmarks = {} }: Props) {
                   </li>
                 ))}
               </ul>
-              <div className="text-[10px] text-blue-600 font-bold bg-blue-50 border border-blue-100/50 p-2 rounded">
-                ⚡ Travel Interval: {district.travelTime}
+              <div className="flex items-center gap-1.5 text-[10px] text-blue-600 font-bold bg-blue-50 border border-blue-100/50 p-2 rounded">
+                <Clock className="w-3.5 h-3.5 shrink-0" />
+                Travel Interval: {district.travelTime}
               </div>
             </div>
           ))}

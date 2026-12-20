@@ -1,6 +1,6 @@
-import Link from "next/link";
 import { MapPin } from "lucide-react";
-import { navigation, type NavEntry } from "./nav-data";
+import Link from "next/link";
+import { type NavEntry, navigation } from "./nav-data";
 
 const PANEL =
   "absolute top-full z-50 mt-1 bg-white border border-gray-200/80 rounded-xl shadow-xl invisible opacity-0 transition-[opacity,visibility] duration-200 group-hover/menu:visible group-hover/menu:opacity-100 group-focus-within/menu:visible group-focus-within/menu:opacity-100 before:absolute before:inset-x-0 before:-top-1.5 before:h-1.5";
@@ -20,7 +20,9 @@ function ModelsPanel({ entry }: { entry: Extract<NavEntry, { menu: "models" }> }
       <Link href={entry.lead.href} prefetch={false} className="block px-4 py-1.5 hover:bg-slate-50 transition-colors group/item">
         <span className="flex items-center gap-2">
           <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
-          <span className="text-xs font-black text-gray-950 group-hover/item:text-blue-600 transition-colors">{entry.lead.name}</span>
+          <span className="text-xs font-black text-gray-950 group-hover/item:text-blue-600 transition-colors">
+            {entry.lead.name}
+          </span>
         </span>
         <span className="block text-[10px] text-gray-400 pl-3.5 mt-0.5">{entry.lead.sub}</span>
       </Link>
@@ -31,7 +33,9 @@ function ModelsPanel({ entry }: { entry: Extract<NavEntry, { menu: "models" }> }
           prefetch={false}
           className="block ml-6 mr-3 px-3 py-1.5 hover:bg-blue-50/50 rounded-md transition-colors group/item"
         >
-          <span className="block text-[11px] font-bold text-gray-700 group-hover/item:text-blue-600 transition-colors">{item.name}</span>
+          <span className="block text-[11px] font-bold text-gray-700 group-hover/item:text-blue-600 transition-colors">
+            {item.name}
+          </span>
           <span className="block text-[9px] text-gray-400 pl-3">{item.sub}</span>
         </Link>
       ))}
@@ -51,7 +55,9 @@ function MorePanel({ entry }: { entry: Extract<NavEntry, { menu: "more" }> }) {
             prefetch={false}
             className="block px-2 py-1.5 hover:bg-blue-50/50 rounded-md transition-colors group/item"
           >
-            <span className="block text-[11px] font-black text-gray-800 group-hover/item:text-blue-600 transition-colors">{item.name}</span>
+            <span className="block text-[11px] font-black text-gray-800 group-hover/item:text-blue-600 transition-colors">
+              {item.name}
+            </span>
             <span className="block text-[9px] text-gray-400">{item.sub}</span>
           </Link>
         ))}
@@ -66,7 +72,9 @@ function MorePanel({ entry }: { entry: Extract<NavEntry, { menu: "more" }> }) {
             className="px-2 py-1 hover:bg-blue-50/50 rounded-md transition-colors group/item flex items-center gap-1.5"
           >
             <MapPin className="w-3 h-3 text-blue-500 shrink-0" />
-            <span className="text-[11px] font-bold text-gray-700 group-hover/item:text-blue-600 transition-colors">{item.name}</span>
+            <span className="text-[11px] font-bold text-gray-700 group-hover/item:text-blue-600 transition-colors">
+              {item.name}
+            </span>
           </Link>
         ))}
       </div>
@@ -94,7 +102,11 @@ export function DesktopNav() {
             {entry.menu === "models" ? <ModelsPanel entry={entry} /> : <MorePanel entry={entry} />}
           </div>
         ) : (
-          <Link key={entry.name} href={entry.href} className="text-xs font-bold text-slate-600 hover:text-blue-600 transition-colors py-1">
+          <Link
+            key={entry.name}
+            href={entry.href}
+            className="text-xs font-bold text-slate-600 hover:text-blue-600 transition-colors py-1"
+          >
             {entry.name}
           </Link>
         ),

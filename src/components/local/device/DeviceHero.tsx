@@ -1,5 +1,6 @@
-import { ArrowLeft, Flame, MapPin, PhoneCall, ShieldCheck, Truck } from "lucide-react";
+import { ArrowLeft, CalendarCheck, Flame, MapPin, PhoneCall, ShieldCheck, Truck } from "lucide-react";
 import Link from "next/link";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { telHref } from "@/config/site";
 import { coverageAreaCount } from "@/content/coverage";
 import type { DeviceContent } from "@/content/devices";
@@ -41,21 +42,15 @@ export function DeviceHero({ device }: { device: DeviceContent }) {
               </span>
             </div>
             <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-4">
-              <Link
-                href={bookingHref(device.bookingName)}
-                className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-md transition-colors cursor-pointer text-center"
-              >
+              <ButtonLink href={bookingHref(device.bookingName)} icon={CalendarCheck} arrow>
                 Book a Free Diagnostic
-              </Link>
-              <a
-                href={telHref}
-                className="px-6 py-3 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-black text-xs uppercase tracking-wider rounded-md transition-colors inline-flex items-center justify-center gap-2"
-              >
-                <PhoneCall className="w-3.5 h-3.5" /> Call Now
-              </a>
+              </ButtonLink>
+              <ButtonLink href={telHref} variant="glass" icon={PhoneCall}>
+                Call Now
+              </ButtonLink>
             </div>
           </div>
-          <div className="lg:col-span-4 bg-slate-800/50 border border-slate-700/60 rounded-2xl p-5 sm:p-6 space-y-4 backdrop-blur-xs">
+          <div className="lg:col-span-4 hero-in bg-slate-800/50 border border-slate-700/60 rounded-2xl p-5 sm:p-6 space-y-4 backdrop-blur-xs">
             <p className="text-xs font-black text-slate-400 uppercase tracking-widest">At a Glance</p>
             <div className="grid grid-cols-2 gap-4">
               {device.stats.map((stat) => (

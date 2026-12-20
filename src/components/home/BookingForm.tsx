@@ -1,4 +1,5 @@
 import { CalendarDays, Clock, Mail, MapPin, MessageSquare, PhoneCall } from "lucide-react";
+import { Eyebrow } from "@/components/ui/Eyebrow";
 import { ServiceCenterCard } from "@/components/ui/ServiceCenterCard";
 import { site, telHref, whatsappHref } from "@/config/site";
 import { BookingDesk } from "./BookingDesk";
@@ -8,11 +9,13 @@ export function BookingForm() {
     <section id="booking-form" className="py-16 bg-[#f8f9fa] border-b border-gray-200 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-left mb-10 space-y-2">
-          <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">Immediate Response</span>
-          <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">Schedule Diagnostic &amp; Courier Pickup</h2>
+          <Eyebrow>Immediate Response</Eyebrow>
+          <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">
+            Schedule Diagnostic &amp; Courier Pickup
+          </h2>
           <p className="text-gray-500 text-xs sm:text-sm max-w-2xl leading-relaxed">
-            Fill out our express dispatch form below. Our team will coordinate with you via call or WhatsApp within 10-15 minutes of booking
-            submission.
+            Fill out our express dispatch form below. Our team will coordinate with you via call or WhatsApp within 10-15 minutes
+            of booking submission.
           </p>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start text-left">

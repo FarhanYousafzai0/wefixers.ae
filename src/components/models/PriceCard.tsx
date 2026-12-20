@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { CalendarCheck } from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { bookingHref } from "@/lib/routes";
 
 export type PriceTier = {
@@ -49,12 +50,9 @@ export function PriceCard({ title, intro, tiers, feesLabel, leadTimeLabel, leadT
           <span className="font-bold text-blue-400">{leadTime}</span>
         </div>
       </div>
-      <Link
-        href={bookingHref(bookingService)}
-        className="block text-center w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-xl transition-all cursor-pointer border border-blue-600"
-      >
+      <ButtonLink href={bookingHref(bookingService)} prefetch={false} icon={CalendarCheck} arrow className="w-full">
         {bookLabel}
-      </Link>
+      </ButtonLink>
     </div>
   );
 }
@@ -62,13 +60,13 @@ export function PriceCard({ title, intro, tiers, feesLabel, leadTimeLabel, leadT
 function TierRow({ tier }: { tier: PriceTier }) {
   return (
     <div
-      className={`flex items-center justify-between p-3.5 border rounded-lg ${
+      className={`flex items-center justify-between gap-3 p-3.5 border rounded-lg ${
         tier.recommended ? "bg-blue-950/40 border-blue-900/40" : "bg-slate-800/50 border-slate-800"
       }`}
     >
       <div>
         {tier.recommended ? (
-          <div className="flex items-center gap-1">
+          <div className="flex items-center flex-wrap gap-x-1.5 gap-y-1">
             <h4 className="text-xs font-black text-white">{tier.name}</h4>
             <span className="bg-emerald-500/10 text-emerald-400 text-[8px] font-black px-1.5 py-0.5 rounded uppercase">
               {tier.recommended}
@@ -79,7 +77,7 @@ function TierRow({ tier }: { tier: PriceTier }) {
         )}
         <p className="text-[9px] text-slate-400">{tier.detail}</p>
       </div>
-      <p className={`text-[10px] font-extrabold uppercase tracking-normal whitespace-nowrap ${accentText[tier.accent]}`}>
+      <p className={`text-[10px] font-extrabold uppercase tracking-normal text-right min-w-18 ${accentText[tier.accent]}`}>
         Lowest Price on Demand
       </p>
     </div>

@@ -1,4 +1,5 @@
 import { CircleCheck, CircleX, Info, type LucideIcon } from "lucide-react";
+import { Eyebrow } from "@/components/ui/Eyebrow";
 import type { Specialist } from "@/content/specialists";
 
 type ScopeListProps = { title: string; items: string[]; icon: LucideIcon; iconColor: string };
@@ -26,11 +27,10 @@ export function ScopeSection({ scope }: { scope: Specialist["scope"] }) {
   return (
     <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <div className="text-left max-w-3xl mb-8 space-y-2">
-        <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">Radical Transparency</span>
+        <Eyebrow>Radical Transparency</Eyebrow>
         <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">What We Can — and Cannot — Do</h2>
         <p className="text-xs sm:text-sm text-gray-500 leading-relaxed">
-          Every repair shop lists what it can fix. Very few tell you where the limits are, so here are ours in plain
-          English.
+          Every repair shop lists what it can fix. Very few tell you where the limits are, so here are ours in plain English.
         </p>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">

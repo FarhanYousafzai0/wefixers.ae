@@ -1,10 +1,7 @@
-import { Calendar, Phone, ShieldCheck } from "lucide-react";
-import Link from "next/link";
+import { CalendarCheck, PhoneCall, ShieldCheck } from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { site, telHref } from "@/config/site";
 import { bookingHref } from "@/lib/routes";
-
-const buttonClass =
-  "w-full sm:w-auto px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-md transition-all flex items-center justify-center gap-2 border border-blue-600";
 
 export function CallToAction() {
   return (
@@ -22,18 +19,16 @@ export function CallToAction() {
             Let&apos;s Restore It with Specialist Precision.
           </h2>
           <p className="text-gray-400 text-xs sm:text-sm max-w-xl mx-auto leading-relaxed">
-            Same-day diagnostics and premium repair with trained technicians are just a quick click or call away. No-fix, no-fee guarantee
-            applies.
+            Same-day diagnostics and premium repair with trained technicians are just a quick click or call away. No-fix, no-fee
+            guarantee applies.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-4">
-            <a href={telHref} className={buttonClass}>
-              <Phone className="w-3.5 h-3.5 fill-white" />
-              <span>Call {site.phone.display}</span>
-            </a>
-            <Link href={bookingHref()} className={buttonClass}>
-              <Calendar className="w-3.5 h-3.5" />
-              <span>Book Appointment</span>
-            </Link>
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 pt-4">
+            <ButtonLink href={telHref} icon={PhoneCall}>
+              Call {site.phone.display}
+            </ButtonLink>
+            <ButtonLink href={bookingHref()} variant="light" icon={CalendarCheck} arrow>
+              Book Appointment
+            </ButtonLink>
           </div>
           <p className="text-[10px] text-gray-500 font-black uppercase tracking-wider pt-2">
             * Pickup services fully active in Downtown Dubai, Marina, Palm, JLT, Jumeirah.

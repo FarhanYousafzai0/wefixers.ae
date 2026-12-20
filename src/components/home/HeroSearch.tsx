@@ -1,7 +1,8 @@
 "use client";
 
 import { Search } from "lucide-react";
-import { useRef, useState, type FormEvent } from "react";
+import { type FormEvent, useRef, useState } from "react";
+import { buttonClass } from "@/components/ui/ButtonLink";
 import { commonSearches, enquiryHref } from "./repair-enquiry";
 
 /** Sends whatever the visitor describes to WhatsApp, with suggestions for common repairs. */
@@ -53,10 +54,8 @@ export function HeroSearch() {
             className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-gray-200 bg-white text-gray-900 placeholder-slate-400 focus:outline-hidden focus:ring-1 focus:ring-blue-500/30 focus:border-blue-500 shadow-xs text-xs transition-all"
           />
         </div>
-        <button
-          type="submit"
-          className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-md transition-all shadow-xs cursor-pointer border border-blue-600"
-        >
+        <button type="submit" className={buttonClass({ className: "sm:py-2.5 sm:px-5" })}>
+          <Search className="w-4 h-4" />
           Find Solution
         </button>
       </form>

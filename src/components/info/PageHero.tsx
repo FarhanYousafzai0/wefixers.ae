@@ -6,7 +6,7 @@ import { pathFor } from "@/lib/routes";
 /** Dark full-width page header. */
 export function PageHero({ children }: { children: ReactNode }) {
   return (
-    <div className="bg-slate-900 text-white py-28 sm:py-36 md:py-40 relative overflow-hidden">
+    <div className="bg-slate-900 text-white pt-24 pb-14 sm:py-32 md:py-40 relative overflow-hidden">
       <div className="absolute inset-0 bg-blue-600/5 pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">{children}</div>
     </div>

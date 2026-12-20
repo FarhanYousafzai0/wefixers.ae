@@ -32,7 +32,9 @@ export function Logo({ size = "md", id }: { size?: keyof typeof SIZES; id: strin
         <span className={`${word} font-extrabold tracking-tighter leading-none text-[#11113d]`}>
           WE<span className="text-blue-600">FIXERS</span>
         </span>
-        <span className={`${tag} font-bold uppercase tracking-[0.08em] text-gray-500 mt-1 whitespace-nowrap`}>{site.tagline}</span>
+        <span className={`${tag} font-bold uppercase tracking-[0.08em] text-gray-500 mt-1 whitespace-nowrap`}>
+          {site.tagline}
+        </span>
       </span>
     </span>
   );

@@ -1,6 +1,6 @@
-import { MapPin, PhoneCall, Search, ShieldCheck } from "lucide-react";
-import Link from "next/link";
+import { CalendarCheck, MapPin, PhoneCall, Search, ShieldCheck } from "lucide-react";
 import { BackHomeLink, HeroBadge, PageHero } from "@/components/info/PageHero";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { telHref } from "@/config/site";
 import type { Specialist } from "@/content/specialists";
 import { bookingHref } from "@/lib/routes";
@@ -22,34 +22,27 @@ export function SpecialistHero({ specialist }: { specialist: Specialist }) {
               <MapPin className="w-3.5 h-3.5 text-blue-500" />
               Dubai-Wide Coverage
             </span>
-            <span className="text-slate-500/40">|</span>
+            <span className="hidden sm:inline text-slate-500/40">|</span>
             <span className="flex items-center gap-1">
               <Search className="w-3.5 h-3.5 text-blue-500" />
               Free 34-Point Diagnostic
             </span>
-            <span className="text-slate-500/40">|</span>
+            <span className="hidden sm:inline text-slate-500/40">|</span>
             <span className="flex items-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
               1-Year Guarantee
             </span>
           </div>
-          <div className="flex flex-wrap items-center gap-3 pt-4">
-            <Link
-              href={bookingHref(specialist.bookingName)}
-              className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-md transition-colors cursor-pointer"
-            >
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-4">
+            <ButtonLink href={bookingHref(specialist.bookingName)} icon={CalendarCheck} arrow>
               Book This Repair
-            </Link>
-            <a
-              href={telHref}
-              className="px-6 py-3 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-black text-xs uppercase tracking-wider rounded-md transition-colors inline-flex items-center gap-2"
-            >
-              <PhoneCall className="w-3.5 h-3.5" />
+            </ButtonLink>
+            <ButtonLink href={telHref} variant="glass" icon={PhoneCall}>
               Call Now
-            </a>
+            </ButtonLink>
           </div>
         </div>
-        <div className="lg:col-span-4 bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
+        <div className="lg:col-span-4 hero-in bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
           <p className="text-xs font-black text-slate-400 uppercase tracking-widest">At a Glance</p>
           <div className="grid grid-cols-2 gap-4">
             {specialist.stats.map(({ label, value }) => (

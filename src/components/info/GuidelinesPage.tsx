@@ -1,5 +1,6 @@
+import { BookingBanner } from "@/components/ui/BookingBanner";
 import { protocolSteps } from "@/content/guidelines";
-import { CtaBanner } from "./CtaBanner";
+import { bookingHref } from "@/lib/routes";
 import { GuidelinesHero } from "./guidelines/GuidelinesHero";
 import { QualityControlSection } from "./guidelines/QualityControlSection";
 import { EquipmentSection, PartGradesSection, StandardsSection } from "./guidelines/StandardsSections";
@@ -18,11 +19,11 @@ export function GuidelinesPage() {
       <EquipmentSection />
       <PartGradesSection />
       <QualityControlSection />
-      <CtaBanner
+      <BookingBanner
         badge="Held to a Higher Standard"
-        heading="Experience Lab-Grade iPhone Repair"
-        subtext="Book a trained WeFixers technician and see the difference our standards make — at your doorstep anywhere in Dubai."
-        service="WeFixers Lab-Grade Repair"
+        title="Experience Lab-Grade iPhone Repair"
+        description="Book a trained WeFixers technician and see the difference our standards make — at your doorstep anywhere in Dubai."
+        bookHref={bookingHref("WeFixers Lab-Grade Repair")}
       />
     </div>
   );

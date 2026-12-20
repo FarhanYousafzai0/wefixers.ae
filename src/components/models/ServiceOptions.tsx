@@ -1,4 +1,4 @@
-import { MapPin, Truck, Zap, type LucideIcon } from "lucide-react";
+import { type LucideIcon, MapPin, Truck, Zap } from "lucide-react";
 import { BadgeHeading } from "./SectionHeadings";
 
 type Props = {
@@ -50,7 +50,7 @@ export function ServiceOptions({ title, description, doorstep, delivery, walkIn,
       eyebrow: "Option 1: Ultimate Speed",
       title: "On-Site Doorstep Mobile Lab",
       body: doorstep.body,
-      tag: `⚡ ${doorstep.tag}`,
+      tag: doorstep.tag,
       pill: "FREE TRAVEL",
     },
     {
@@ -59,7 +59,7 @@ export function ServiceOptions({ title, description, doorstep, delivery, walkIn,
       eyebrow: delivery.eyebrow,
       title: "Free Pickup, Repair & Delivery",
       body: delivery.body,
-      tag: "🔄 Door-to-Door Service",
+      tag: "Door-to-Door Service",
       pill: "2-HOUR RETURN",
     },
     {
@@ -68,7 +68,7 @@ export function ServiceOptions({ title, description, doorstep, delivery, walkIn,
       eyebrow: "Option 3: Direct Lab Visit",
       title: "Walk-In Specialty Lab (JBR)",
       body: walkIn.body,
-      tag: "📍 JBR Murjan 1 Location",
+      tag: "JBR Murjan 1 Location",
       pill: "WALK-IN READY",
     },
   ];
@@ -92,10 +92,10 @@ function OptionCard({ option, inverted }: { option: Option; inverted: boolean })
   const Icon = option.icon;
   return (
     <div
-      className={`${inverted ? "bg-slate-50" : "bg-white"} border border-gray-200 rounded-2xl p-6 space-y-4 hover:border-blue-500/40 transition-colors shadow-2xs flex flex-col justify-between`}
+      className={`${inverted ? "bg-slate-50" : "bg-white"} border border-gray-200 rounded-2xl p-6 space-y-4 card reveal shadow-2xs flex flex-col justify-between`}
     >
       <div className="space-y-4">
-        <div className={`h-12 w-12 rounded-xl flex items-center justify-center border ${accent.icon}`}>
+        <div className={`card-icon h-12 w-12 rounded-xl flex items-center justify-center border ${accent.icon}`}>
           <Icon className="w-6 h-6" />
         </div>
         <div className="space-y-1">
@@ -106,7 +106,10 @@ function OptionCard({ option, inverted }: { option: Option; inverted: boolean })
       </div>
       <div className="pt-4 border-t border-gray-200/60 mt-auto">
         <div className={`text-[10px] font-bold border p-2 rounded flex items-center justify-between ${accent.tag}`}>
-          <span>{option.tag}</span>
+          <span className="flex items-center gap-1.5">
+            <Icon className="w-3.5 h-3.5 shrink-0" />
+            {option.tag}
+          </span>
           <span className={`text-white font-extrabold text-[8px] px-2 py-0.5 rounded ${accent.pill}`}>{option.pill}</span>
         </div>
       </div>

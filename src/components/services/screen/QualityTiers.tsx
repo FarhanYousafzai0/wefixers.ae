@@ -1,5 +1,7 @@
-import Link from "next/link";
-import { screenTiers, type ScreenTier } from "@/content/screen-service";
+import { CalendarCheck } from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
+import { Eyebrow } from "@/components/ui/Eyebrow";
+import { type ScreenTier, screenTiers } from "@/content/screen-service";
 import { bookingHref } from "@/lib/routes";
 import { Tabs } from "./Tabs";
 
@@ -41,13 +43,15 @@ function TierPanel({ tier }: { tier: ScreenTier }) {
             <span className="font-black text-blue-600 text-sm">{tier.cost}</span>
           </div>
         </div>
-        <Link
+        <ButtonLink
           href={bookingHref(`Screen Replacement - ${tier.name}`)}
           prefetch={false}
-          className="block text-center w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-black uppercase tracking-wider rounded-md cursor-pointer border border-blue-600"
+          icon={CalendarCheck}
+          arrow
+          className="w-full"
         >
           Choose This Screen Option
-        </Link>
+        </ButtonLink>
       </div>
     </div>
   );
@@ -58,7 +62,7 @@ const tierTabs = screenTiers.map((tier) => ({
   label: (
     <>
       <span className="block text-[9px] font-black uppercase tracking-wider text-gray-400">Tier</span>
-      <span className="block text-xs sm:text-sm font-black mt-0.5 whitespace-nowrap">{tier.tabLabel}</span>
+      <span className="block text-xs sm:text-sm font-black mt-0.5 leading-tight">{tier.tabLabel}</span>
     </>
   ),
   panel: <TierPanel tier={tier} />,
@@ -68,11 +72,11 @@ export function QualityTiers() {
   return (
     <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
       <div className="text-left mb-8 space-y-2">
-        <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">Authenticity Matrix</span>
+        <Eyebrow>Authenticity Matrix</Eyebrow>
         <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">Understand Your Screen Quality Tiers</h2>
         <p className="text-sm text-gray-500 max-w-3xl leading-relaxed">
-          We are completely transparent. We don&apos;t hide cheap copy screens under vague generic names. Compare our available tiers below
-          and choose what matches your requirement and budget.
+          We are completely transparent. We don&apos;t hide cheap copy screens under vague generic names. Compare our available
+          tiers below and choose what matches your requirement and budget.
         </p>
       </div>
       <Tabs
@@ -81,7 +85,7 @@ export function QualityTiers() {
         tabs={tierTabs}
         defaultTab="oem"
         listClassName="grid grid-cols-3 gap-2 sm:gap-4 max-w-2xl mb-6"
-        tabClassName="p-3 rounded-lg text-center cursor-pointer border transition-all"
+        tabClassName="p-2 sm:p-3 rounded-lg text-center cursor-pointer border transition-all"
         activeClassName="bg-white border-blue-600 shadow-sm text-blue-600"
         inactiveClassName="bg-white border-gray-200 text-gray-500 hover:border-gray-300"
       />

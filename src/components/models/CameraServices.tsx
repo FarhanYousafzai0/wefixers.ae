@@ -36,11 +36,8 @@ export function CameraServices({ series }: { series: string }) {
       />
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         {services.map(({ icon: Icon, title, description }) => (
-          <div
-            key={title}
-            className="bg-white border border-gray-200 rounded-2xl p-6 space-y-3 hover:border-blue-500/40 transition-colors shadow-xs"
-          >
-            <div className="h-12 w-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100">
+          <div key={title} className="bg-white border border-gray-200 rounded-2xl p-6 space-y-3 card reveal shadow-xs">
+            <div className="card-icon h-12 w-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100">
               <Icon className="w-6 h-6" />
             </div>
             <h3 className="font-black text-gray-900 text-sm tracking-tight font-sans">{title}</h3>

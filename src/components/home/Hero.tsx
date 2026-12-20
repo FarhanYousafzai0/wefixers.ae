@@ -1,6 +1,6 @@
-import { Award, Clock, MapPin, Shield } from "lucide-react";
+import { Award, Clock, MapPin, Search, Shield, Truck } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { bookingHref } from "@/lib/routes";
 import { HeroSearch } from "./HeroSearch";
 import { commonSearches, enquiryHref } from "./repair-enquiry";
@@ -32,16 +32,17 @@ export function Hero() {
             <div className="space-y-3 max-w-xl">
               <p className="text-xs sm:text-sm text-gray-500 leading-relaxed">
                 Cracked screen, dead battery or water damage? Get same-day{" "}
-                <strong className="text-gray-700">iPhone repair in Dubai</strong> at your doorstep in under 30 minutes — high quality
-                screens, genuine parts, TrueTone &amp; Face ID preserved.
+                <strong className="text-gray-700">iPhone repair in Dubai</strong> at your doorstep in under 30 minutes — high
+                quality screens, genuine parts, TrueTone &amp; Face ID preserved.
               </p>
               <p className="text-xs sm:text-sm text-gray-500 leading-relaxed">
-                From the iPhone 11 to the brand-new iPhone 17, our trained engineers replace screens, batteries and cameras inside a
-                HEPA-filtered mobile lab van that comes to you — across Dubai Marina, Downtown, Palm Jumeirah, Business Bay, JBR and JLT.
+                From the iPhone 11 to the brand-new iPhone 17, our trained engineers replace screens, batteries and cameras inside
+                a HEPA-filtered mobile lab van that comes to you — across Dubai Marina, Downtown, Palm Jumeirah, Business Bay, JBR
+                and JLT.
               </p>
               <p className="text-xs sm:text-sm text-gray-500 leading-relaxed">
-                Just tell us what&apos;s wrong below and we&apos;ll send you an instant, transparent quote — with free call-out and no
-                hidden fees, anywhere in Dubai.
+                Just tell us what&apos;s wrong below and we&apos;ll send you an instant, transparent quote — with free call-out
+                and no hidden fees, anywhere in Dubai.
               </p>
             </div>
             <HeroSearch />
@@ -53,8 +54,9 @@ export function Hero() {
                   href={enquiryHref(search)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[10px] bg-white hover:bg-blue-50 hover:text-blue-600 text-gray-600 font-black px-2.5 py-1 rounded-md border border-gray-200/80 transition-all"
+                  className="text-[10px] bg-white hover:bg-blue-50 hover:text-blue-600 text-gray-600 font-black px-2.5 py-1 rounded-md border border-gray-200/80 transition-all inline-flex items-center gap-1"
                 >
+                  <Search className="w-3 h-3 text-blue-600" />
                   {search}
                 </a>
               ))}
@@ -81,19 +83,18 @@ export function Hero() {
                 preload
                 fetchPriority="high"
               />
-              <div className="absolute bottom-4 left-4 right-4 bg-white/95 p-3.5 rounded-lg shadow-sm border border-gray-100 flex items-center justify-between">
+              <div className="absolute bottom-4 left-4 right-4 bg-white/95 p-3.5 rounded-lg shadow-sm border border-gray-100 flex items-center justify-between gap-3">
                 <div>
-                  <p className="text-[9px] font-black text-blue-600 tracking-wider uppercase leading-none mb-1">Dubai Coverage Area</p>
-                  <p className="text-xs font-extrabold text-gray-900 leading-none">
+                  <p className="text-[9px] font-black text-blue-600 tracking-wider uppercase leading-none mb-1">
+                    Dubai Coverage Area
+                  </p>
+                  <p className="text-xs font-extrabold text-gray-900 leading-snug">
                     Marina, Downtown, Palm &amp; JLT and all areas of Dubai
                   </p>
                 </div>
-                <Link
-                  href={bookingHref()}
-                  className="text-center bg-blue-600 hover:bg-blue-700 text-white font-black text-[10px] uppercase tracking-wider px-3.5 py-2 rounded-md transition-colors shadow-xs border border-blue-600"
-                >
+                <ButtonLink href={bookingHref()} size="sm" icon={Truck} className="shrink-0">
                   Book Pickup
-                </Link>
+                </ButtonLink>
               </div>
             </div>
           </div>

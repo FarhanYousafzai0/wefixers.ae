@@ -1,5 +1,17 @@
-import { Battery, Camera, CircleCheck, CircleQuestionMark, Clock, FlameKindling, Smartphone, Sparkles } from "lucide-react";
-import Link from "next/link";
+import {
+  Battery,
+  CalendarCheck,
+  Camera,
+  CircleCheck,
+  CircleQuestionMark,
+  Clock,
+  Droplets,
+  FileText,
+  Smartphone,
+  Sparkles,
+} from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
+import { Eyebrow } from "@/components/ui/Eyebrow";
 import { bookingHref, pathFor } from "@/lib/routes";
 
 const services = [
@@ -50,7 +62,7 @@ const services = [
     description:
       "Accidentally dropped in salt water or pool? We execute ultrasonic chemical baths, board dehydration, and micro-soldering.",
     duration: "Same Day",
-    icon: <FlameKindling className="w-6 h-6 text-rose-500" />,
+    icon: <Droplets className="w-6 h-6 text-rose-500" />,
     bullets: ["Ultrasonic De-oxidation", "Micro-soldering Board Repair", "Full Board Dehydration"],
   },
   {
@@ -73,11 +85,11 @@ export function Services() {
       <Watermark />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-left max-w-3xl mb-12 space-y-2">
-          <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">Expert Diagnostics</span>
+          <Eyebrow>Expert Diagnostics</Eyebrow>
           <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">iPhone Specialist Repair Solutions</h2>
           <p className="text-gray-500 text-xs sm:text-sm max-w-2xl leading-relaxed">
-            Select one of our specialized diagnostic pathways below. We use state-of-the-art tools, dust-free workstations, and premium
-            tested components.
+            Select one of our specialized diagnostic pathways below. We use state-of-the-art tools, dust-free workstations, and
+            premium tested components.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -92,10 +104,10 @@ export function Services() {
 
 function ServiceCard({ service }: { service: Service }) {
   return (
-    <article className="reveal p-5 rounded-lg bg-white border border-gray-200/80 shadow-xs hover:border-gray-300 transition-all duration-300 flex flex-col justify-between">
+    <article className="card reveal p-5 rounded-xl bg-white border border-gray-200/80 flex flex-col justify-between">
       <div>
         <div className="flex items-start justify-between mb-4">
-          <div className="p-2.5 rounded-lg border bg-gray-50 border-gray-100">{service.icon}</div>
+          <div className="card-icon p-2.5 rounded-lg border bg-gray-50 border-gray-100">{service.icon}</div>
           <div className="text-right">
             <p className="text-[9px] font-black text-gray-400 tracking-wider uppercase">Pricing</p>
             <p className="text-sm font-black text-gray-900">On Request</p>
@@ -122,22 +134,12 @@ function ServiceCard({ service }: { service: Service }) {
           <span>{service.duration}</span>
         </div>
         <div className="flex items-center gap-1.5">
-          <Link
-            href={pathFor(service.id)}
-            prefetch={false}
-            className="px-2.5 py-2 text-[10px] font-black uppercase tracking-wider text-blue-600 bg-blue-50 hover:bg-blue-100 rounded-md transition-colors border border-blue-50/50"
-          >
-            Specs &amp; Pricing
-            <span className="sr-only"> for {service.title}</span>
-          </Link>
-          <Link
-            href={bookingHref(service.title)}
-            prefetch={false}
-            className="px-3 py-2 text-[10px] sm:text-[11px] font-black uppercase tracking-wider rounded-md transition-all shadow-xs bg-blue-600 text-white hover:bg-blue-700 border border-blue-600 hover:border-blue-700"
-          >
-            Book
-            <span className="sr-only"> {service.title}</span>
-          </Link>
+          <ButtonLink href={pathFor(service.id)} prefetch={false} variant="outline" size="sm" icon={FileText} className="px-2.5!">
+            Specs<span className="sr-only"> &amp; pricing for {service.title}</span>
+          </ButtonLink>
+          <ButtonLink href={bookingHref(service.title)} prefetch={false} size="sm" icon={CalendarCheck}>
+            Book<span className="sr-only"> {service.title}</span>
+          </ButtonLink>
         </div>
       </div>
     </article>

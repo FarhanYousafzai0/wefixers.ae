@@ -1,8 +1,9 @@
-import { Battery, Camera, Droplets, Laptop, MapPin, Search, Smartphone, Tablet } from "lucide-react";
+import { Battery, Camera, Droplets, House, Laptop, MapPin, PhoneCall, Search, Smartphone, Tablet } from "lucide-react";
 import Link from "next/link";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { site, telHref } from "@/config/site";
 import { locations } from "@/content/locations";
-import { locationPath, pathFor, type LocationId } from "@/lib/routes";
+import { type LocationId, locationPath, pathFor } from "@/lib/routes";
 import { PageHero } from "./PageHero";
 
 const popularPages = [
@@ -16,16 +17,7 @@ const popularPages = [
   { id: "faqs-page", icon: Search, label: "Repair FAQs" },
 ];
 
-const areas: LocationId[] = [
-  "marina",
-  "downtown",
-  "palm",
-  "jumeirah",
-  "jlt",
-  "business-bay",
-  "dubai-hills",
-  "silicon-oasis",
-];
+const areas: LocationId[] = ["marina", "downtown", "palm", "jumeirah", "jlt", "business-bay", "dubai-hills", "silicon-oasis"];
 
 export function NotFoundPage() {
   return (
@@ -40,22 +32,16 @@ export function NotFoundPage() {
             <span className="text-blue-500">— but your iPhone can still be fixed</span>
           </h1>
           <p className="text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
-            The link you followed is broken or the page has moved. Pick a service below, or call us and we will send a
-            technician to your door anywhere in Dubai.
+            The link you followed is broken or the page has moved. Pick a service below, or call us and we will send a technician
+            to your door anywhere in Dubai.
           </p>
-          <div className="flex flex-wrap items-center gap-3 pt-4">
-            <Link
-              href={pathFor("home")}
-              className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-md transition-colors cursor-pointer"
-            >
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-4">
+            <ButtonLink href={pathFor("home")} icon={House}>
               Back to Home
-            </Link>
-            <a
-              href={telHref}
-              className="px-6 py-3 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-black text-xs uppercase tracking-wider rounded-md transition-colors inline-block"
-            >
+            </ButtonLink>
+            <ButtonLink href={telHref} variant="glass" icon={PhoneCall}>
               Call {site.phone.display}
-            </a>
+            </ButtonLink>
           </div>
         </div>
       </PageHero>
@@ -68,9 +54,9 @@ export function NotFoundPage() {
                 key={id}
                 href={pathFor(id)}
                 prefetch={false}
-                className="flex items-center gap-3 text-left bg-white border border-gray-200 rounded-xl p-4 hover:border-blue-500/50 transition-colors cursor-pointer group shadow-2xs"
+                className="flex items-center gap-3 text-left bg-white border border-gray-200 rounded-xl p-4 card reveal cursor-pointer group shadow-2xs"
               >
-                <span className="h-10 w-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100 shrink-0">
+                <span className="card-icon h-10 w-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100 shrink-0">
                   <Icon className="w-4.5 h-4.5" />
                 </span>
                 <span className="text-xs font-black text-gray-900 group-hover:text-blue-600 transition-colors">{label}</span>
@@ -86,7 +72,7 @@ export function NotFoundPage() {
                 key={id}
                 href={locationPath(id)}
                 prefetch={false}
-                className="flex items-center gap-2.5 text-left bg-white border border-gray-200 rounded-xl p-4 hover:border-blue-500/50 transition-colors cursor-pointer group shadow-2xs"
+                className="flex items-center gap-2.5 text-left bg-white border border-gray-200 rounded-xl p-4 card reveal cursor-pointer group shadow-2xs"
               >
                 <MapPin className="w-4 h-4 text-blue-600 shrink-0" />
                 <span className="text-xs font-black text-gray-900 group-hover:text-blue-600 transition-colors">

@@ -1,6 +1,7 @@
 "use client";
 
-import { useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { Smartphone } from "lucide-react";
+import { type KeyboardEvent, type ReactNode, useId, useRef, useState } from "react";
 
 type Props = {
   label: string;
@@ -32,7 +33,13 @@ export function SeriesTabs({ label, defaultId, tabs }: Props) {
 
   return (
     <>
-      <div ref={tabList} role="tablist" aria-label={label} onKeyDown={onKeyDown} className="flex flex-wrap gap-2 mb-8">
+      <div
+        ref={tabList}
+        role="tablist"
+        aria-label={label}
+        onKeyDown={onKeyDown}
+        className="flex gap-2 mb-8 overflow-x-auto no-scrollbar -mx-4 px-4 py-1 sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible"
+      >
         {tabs.map(({ id, title }) => {
           const active = id === activeId;
           return (
@@ -45,12 +52,13 @@ export function SeriesTabs({ label, defaultId, tabs }: Props) {
               aria-controls={`${baseId}-panel-${id}`}
               tabIndex={active ? 0 : -1}
               onClick={() => setActiveId(id)}
-              className={`px-4 py-2.5 rounded-md text-xs font-black uppercase tracking-wider cursor-pointer border transition-all ${
+              className={`btn inline-flex items-center gap-1.5 shrink-0 px-4 py-2.5 rounded-lg text-xs font-black uppercase tracking-wider cursor-pointer border ${
                 active
                   ? "bg-blue-600 border-blue-600 text-white shadow-xs"
                   : "bg-white border-gray-200 text-gray-600 hover:border-gray-300"
               }`}
             >
+              <Smartphone className="w-3.5 h-3.5" />
               {title}
             </button>
           );

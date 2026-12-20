@@ -6,7 +6,7 @@ type HeroProps = { badge: string; title: string; intro: string; turnaround: stri
 /** Dark page header. `children` is the summary card beside the heading. */
 export function HubHero({ badge, title, intro, turnaround, children }: HeroProps) {
   return (
-    <div className="bg-slate-900 text-white py-28 sm:py-36 md:py-40 relative overflow-hidden">
+    <div className="bg-slate-900 text-white pt-24 pb-14 sm:py-32 md:py-40 relative overflow-hidden">
       <div className="absolute inset-0 bg-blue-600/5 pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -25,12 +25,12 @@ export function HubHero({ badge, title, intro, turnaround, children }: HeroProps
                 <MapPin className="w-3.5 h-3.5 text-blue-500" />
                 Dubai-Wide Coverage
               </span>
-              <span className="text-slate-500/40">|</span>
+              <span className="hidden sm:inline text-slate-500/40">|</span>
               <span className="flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5 text-blue-500" />
                 {turnaround}
               </span>
-              <span className="text-slate-500/40">|</span>
+              <span className="hidden sm:inline text-slate-500/40">|</span>
               <span className="flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
                 1-Year Guarantee
@@ -48,7 +48,7 @@ type CardProps = { title: string; status: string; checklist: string[]; children:
 
 export function HeroCard({ title, status, checklist, children }: CardProps) {
   return (
-    <div className="bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
+    <div className="hero-in bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
       <div className="flex items-center justify-between">
         <p className="text-xs font-black text-slate-400 uppercase tracking-widest">{title}</p>
         <span className="text-[9px] font-black text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded uppercase tracking-wider">

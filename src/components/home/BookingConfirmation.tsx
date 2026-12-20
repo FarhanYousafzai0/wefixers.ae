@@ -44,7 +44,12 @@ export function BookingConfirmation({ booking, onDismiss }: Props) {
           </div>
           <p className="text-emerald-800 text-[11px]">
             WhatsApp did not open?{" "}
-            <a href={booking.href} target="_blank" rel="noopener noreferrer" className="font-black underline hover:text-emerald-950">
+            <a
+              href={booking.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-black underline hover:text-emerald-950"
+            >
               Open the message again
             </a>
           </p>

@@ -1,6 +1,7 @@
-import { ShieldAlert, Smartphone } from "lucide-react";
-import Link from "next/link";
-import { iphone13Variants, type Iphone13Variant } from "@/content/iphone13-screen";
+import { CalendarCheck, ShieldAlert, Smartphone } from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
+import { Eyebrow } from "@/components/ui/Eyebrow";
+import { type Iphone13Variant, iphone13Variants } from "@/content/iphone13-screen";
 import { bookingHref } from "@/lib/routes";
 import { Tabs } from "./Tabs";
 
@@ -79,10 +80,10 @@ function PriceCard({ variant }: { variant: Iphone13Variant }) {
       </div>
       <div className="space-y-3">
         {priceTiers.map(({ name, detail, cardClass, priceClass, recommended }) => (
-          <div key={name} className={`flex items-center justify-between p-3.5 border rounded-lg ${cardClass}`}>
+          <div key={name} className={`flex items-center justify-between gap-3 p-3.5 border rounded-lg ${cardClass}`}>
             <div>
               {recommended ? (
-                <div className="flex items-center gap-1">
+                <div className="flex items-center flex-wrap gap-x-1.5 gap-y-1">
                   <h4 className="text-xs font-black text-white">{name}</h4>
                   <span className="bg-emerald-500/10 text-emerald-400 text-[8px] font-black px-1.5 py-0.5 rounded uppercase">
                     Highly Recommended
@@ -94,7 +95,7 @@ function PriceCard({ variant }: { variant: Iphone13Variant }) {
               <p className="text-[9px] text-slate-400">{detail}</p>
             </div>
             <div className="text-right">
-              <p className={`text-[10px] font-extrabold uppercase tracking-normal whitespace-nowrap ${priceClass}`}>
+              <p className={`text-[10px] font-extrabold uppercase tracking-normal text-right min-w-18 ${priceClass}`}>
                 Lowest Price on Demand
               </p>
             </div>
@@ -111,13 +112,15 @@ function PriceCard({ variant }: { variant: Iphone13Variant }) {
           <span className="font-bold text-blue-400">{variant.estimatedTime}</span>
         </div>
       </div>
-      <Link
+      <ButtonLink
         href={bookingHref(`iPhone 13 Series - ${variant.name}`)}
         prefetch={false}
-        className="block text-center w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-xl transition-all cursor-pointer border border-blue-600"
+        icon={CalendarCheck}
+        arrow
+        className="w-full"
       >
         Book {variant.name}
-      </Link>
+      </ButtonLink>
     </div>
   );
 }
@@ -142,11 +145,11 @@ export function VariantSpecs() {
   return (
     <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div className="text-left mb-8 space-y-2">
-        <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">Interactive Specs Calculator</span>
+        <Eyebrow>Interactive Specs Calculator</Eyebrow>
         <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">Select Your iPhone 13 Variant</h2>
         <p className="text-xs sm:text-sm text-gray-500 max-w-3xl leading-relaxed">
-          Choose your specific model to see individual hardware display specifications, factory glass properties, and localized honest
-          transparent pricing with WeFixers.
+          Choose your specific model to see individual hardware display specifications, factory glass properties, and localized
+          honest transparent pricing with WeFixers.
         </p>
       </div>
       <Tabs

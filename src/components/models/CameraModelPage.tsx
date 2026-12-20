@@ -10,7 +10,7 @@ import { HeroCardHeader, HeroChecklist, ModelHero } from "./ModelHero";
 import { PriceCard, type PriceTier } from "./PriceCard";
 import { SeoSection } from "./SeoSection";
 import { ServiceOptions } from "./ServiceOptions";
-import { SymptomsSection, type IconCard } from "./SymptomsSection";
+import { type IconCard, SymptomsSection } from "./SymptomsSection";
 import { VariantProfile } from "./VariantProfile";
 import { VariantSection } from "./VariantSection";
 
@@ -43,7 +43,8 @@ const symptoms: IconCard[] = [
   {
     icon: Sparkles,
     title: "Spots, Flares or Green Dots",
-    description: "Strange light flares, purple haze or dust specks appear in photos — a sign of internal contamination or damage.",
+    description:
+      "Strange light flares, purple haze or dust specks appear in photos — a sign of internal contamination or damage.",
   },
 ];
 
@@ -109,12 +110,7 @@ export function CameraModelPage({ model }: { model: ModelId }) {
 
   return (
     <div className="bg-[#fafbfc] min-h-screen relative text-left">
-      <ModelHero
-        content={content}
-        service="Camera Replacement"
-        turnaround="30-Minute Doorstep Fix"
-        assurance="1-Year Guarantee"
-      >
+      <ModelHero content={content} service="Camera Replacement" turnaround="30-Minute Doorstep Fix" assurance="1-Year Guarantee">
         <HeroCardHeader title="Camera Module" status="Genuine" />
         <LensGrid />
         <HeroChecklist items={content.qualityCheckpoints} divided />

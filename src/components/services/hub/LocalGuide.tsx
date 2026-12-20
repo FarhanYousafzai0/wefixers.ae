@@ -1,4 +1,5 @@
 import { ServiceCenterCard } from "@/components/ui/ServiceCenterCard";
+import { TopicCard } from "@/components/ui/TopicCard";
 import type { LocalTopic } from "./types";
 
 type Props = { title: string; paragraphs: string[]; topicsTitle: string; topics: LocalTopic[]; whyUs: string };
@@ -22,14 +23,11 @@ export function LocalGuide({ title, paragraphs, topicsTitle, topics, whyUs }: Pr
               <h3 className="text-xs font-black uppercase text-gray-900 tracking-wider">{topicsTitle}</h3>
               <div className="grid grid-cols-1 gap-4">
                 {topics.map((topic) => (
-                  <div key={topic.title} className="bg-white p-4 rounded-lg border border-gray-200/80 space-y-1.5 shadow-2xs">
-                    <h4 className="text-xs font-black text-blue-600 font-sans">{topic.title}</h4>
-                    <p className="text-xs text-gray-600 leading-relaxed">
-                      {topic.body.map((part) =>
-                        typeof part === "string" ? part : <strong key={part.strong}>{part.strong}</strong>,
-                      )}
-                    </p>
-                  </div>
+                  <TopicCard key={topic.title} title={topic.title} compact>
+                    {topic.body.map((part) =>
+                      typeof part === "string" ? part : <strong key={part.strong}>{part.strong}</strong>,
+                    )}
+                  </TopicCard>
                 ))}
               </div>
             </div>

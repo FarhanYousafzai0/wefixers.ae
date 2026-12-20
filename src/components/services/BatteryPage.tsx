@@ -7,9 +7,9 @@ import {
   batteryGuide,
   batteryPriceTiers,
   batterySeries,
+  type BatterySeries,
   batterySymptoms,
   batteryTopics,
-  type BatterySeries,
 } from "@/content/battery-service";
 import { CoverageAreas } from "./hub/CoverageAreas";
 import { HubCta } from "./hub/HubCta";

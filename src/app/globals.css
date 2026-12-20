@@ -67,21 +67,89 @@
   }
 }
 
-/* Fade-up on scroll, in CSS only: content stays visible without JavaScript or browser support. */
-@utility reveal {
-  @media (prefers-reduced-motion: no-preference) {
-    @supports (animation-timeline: view()) {
-      animation: reveal-up linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 45%;
+@utility btn {
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    color 0.2s,
+    box-shadow 0.2s,
+    scale 0.2s;
+
+  &:active {
+    scale: 0.97;
+  }
+}
+
+@utility card {
+  transition:
+    translate 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s,
+    border-color 0.3s;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 0.04);
+
+  @media (hover: hover) {
+    &:hover {
+      translate: 0 -4px;
+      border-color: color-mix(in srgb, var(--color-blue-500) 50%, transparent);
+      box-shadow: 0 14px 28px -12px rgb(15 23 42 / 0.18);
     }
   }
 }
 
-@keyframes reveal-up {
+@utility card-icon {
+  transition: scale 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+
+  .card:hover & {
+    scale: 1.1;
+  }
+}
+
+/* Marks elements that ScrollReveal fades in. */
+@utility reveal {
+  backface-visibility: hidden;
+}
+
+/* Gentle entrance for the hero's side panel. The main heading never waits for it. */
+@utility hero-in {
+  animation: rise-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes rise-in {
   from {
     opacity: 0;
-    transform: translateY(15px);
+    transform: translateY(16px);
+  }
+}
+
+@layer components {
+  [role="tabpanel"] {
+    animation: rise-in 0.35s ease-out;
+  }
+
+  dialog[open] {
+    animation: rise-in 0.25s ease-out;
+  }
+
+  /* Smooth accordions where supported; others open instantly. */
+  @supports (interpolate-size: allow-keywords) {
+    details {
+      interpolate-size: allow-keywords;
+    }
+
+    details::details-content {
+      block-size: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition:
+        block-size 0.3s ease,
+        opacity 0.3s ease,
+        content-visibility 0.3s allow-discrete;
+    }
+
+    details[open]::details-content {
+      block-size: auto;
+      opacity: 1;
+    }
   }
 }
 

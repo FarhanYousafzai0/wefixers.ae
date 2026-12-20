@@ -1,7 +1,8 @@
 "use client";
 
 import { MessageCircleQuestionMark, Search } from "lucide-react";
-import { useState, type ReactNode } from "react";
+import { type ReactNode, useState } from "react";
+import { TopicIcon } from "@/components/ui/TopicIcon";
 import type { FaqCategory } from "@/content/faqs";
 import { PageHero } from "./PageHero";
 
@@ -40,15 +41,20 @@ export function FaqExplorer({ categories, backLink, intro, sidebar }: Props) {
         </div>
       </PageHero>
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <div role="group" aria-label="Filter by category" className="flex flex-wrap gap-2 mb-8">
+        <div
+          role="group"
+          aria-label="Filter by category"
+          className="flex gap-2 mb-8 overflow-x-auto no-scrollbar -mx-4 px-4 py-1 sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible"
+        >
           {[ALL, ...categories.map(({ name }) => name)].map((name) => (
             <button
               key={name}
               type="button"
               aria-pressed={name === category}
               onClick={() => setCategory(name)}
-              className={`px-3.5 py-2 rounded-md text-xs font-black uppercase tracking-wider cursor-pointer border transition-all ${name === category ? "bg-blue-600 border-blue-600 text-white shadow-xs" : "bg-white border-gray-200 text-gray-600 hover:border-gray-300"}`}
+              className={`btn inline-flex items-center gap-1.5 shrink-0 px-3.5 py-2 rounded-lg text-xs font-black uppercase tracking-wider cursor-pointer border ${name === category ? "bg-blue-600 border-blue-600 text-white shadow-xs" : "bg-white border-gray-200 text-gray-600 hover:border-gray-300"}`}
             >
+              <TopicIcon topic={name === ALL ? "guideline" : name} className="w-3.5 h-3.5" />
               {name}
             </button>
           ))}

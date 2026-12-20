@@ -1,3 +1,4 @@
+import { MapPinned } from "lucide-react";
 import { mapsEmbedSrc, mapsHref, site } from "@/config/site";
 
 /** Address and map card. `wide` matches the homepage, the default matches the service pages. */
@@ -30,7 +31,8 @@ export function ServiceCenterCard({ wide = false }: { wide?: boolean }) {
           rel="noopener noreferrer"
           className="text-blue-600 hover:text-blue-700 font-black text-xs inline-flex items-center gap-1"
         >
-          Open in Google Maps →
+          <MapPinned className="w-3.5 h-3.5" />
+          Open in Google Maps
         </a>
       </div>
     </div>

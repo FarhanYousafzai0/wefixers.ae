@@ -1,12 +1,13 @@
-import { ArrowLeft, Clock, Flame, MapPin, Navigation, PhoneCall, ShieldCheck, Truck } from "lucide-react";
+import { ArrowLeft, CalendarCheck, Clock, Flame, MapPin, Navigation, PhoneCall, ShieldCheck, Truck } from "lucide-react";
 import Link from "next/link";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { telHref } from "@/config/site";
 import type { LocationContent } from "@/content/locations";
 import { pathFor } from "@/lib/routes";
 
 export function LocationHero({ location, bookHref }: { location: LocationContent; bookHref: string }) {
   return (
-    <div className="bg-slate-900 text-white py-28 sm:py-36 md:py-40 relative overflow-hidden">
+    <div className="bg-slate-900 text-white pt-24 pb-14 sm:py-32 md:py-40 relative overflow-hidden">
       <div className="absolute inset-0 bg-blue-600/5 pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <Link
@@ -30,31 +31,25 @@ export function LocationHero({ location, bookHref }: { location: LocationContent
               <span className="flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5 text-blue-500" /> Arrives in {location.responseTime}
               </span>
-              <span className="text-slate-500/40">|</span>
+              <span className="hidden sm:inline text-slate-500/40">|</span>
               <span className="flex items-center gap-1">
                 <Truck className="w-3.5 h-3.5 text-blue-500" /> No Call-Out Fee
               </span>
-              <span className="text-slate-500/40">|</span>
+              <span className="hidden sm:inline text-slate-500/40">|</span>
               <span className="flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" /> 1-Year Guarantee
               </span>
             </div>
-            <div className="flex flex-wrap items-center gap-3 pt-4">
-              <Link
-                href={bookHref}
-                className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-md transition-colors cursor-pointer"
-              >
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-4">
+              <ButtonLink href={bookHref} icon={CalendarCheck} arrow>
                 Book a {location.shortName} Technician
-              </Link>
-              <a
-                href={telHref}
-                className="px-6 py-3 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-black text-xs uppercase tracking-wider rounded-md transition-colors inline-flex items-center gap-2"
-              >
-                <PhoneCall className="w-3.5 h-3.5" /> Call Now
-              </a>
+              </ButtonLink>
+              <ButtonLink href={telHref} variant="glass" icon={PhoneCall}>
+                Call Now
+              </ButtonLink>
             </div>
           </div>
-          <div className="lg:col-span-4 bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
+          <div className="lg:col-span-4 hero-in bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
             <div className="flex items-center gap-2">
               <MapPin className="w-4 h-4 text-blue-500" />
               <p className="text-xs font-black text-slate-400 uppercase tracking-widest">{location.areaName} Coverage</p>

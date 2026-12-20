@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Suspense, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { preload } from "react-dom";
 import { FloatingContact } from "@/components/layout/FloatingContact";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { ScrollReveal } from "@/components/layout/ScrollReveal";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { site } from "@/config/site";
 import { businessJsonLd } from "@/lib/seo";
@@ -32,17 +33,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <JsonLd data={businessJsonLd} />
         <div className="min-h-screen bg-[#fafbfc] text-slate-800 antialiased font-sans selection:bg-blue-600 selection:text-white relative">
-          {/* Boundaries let React hydrate each part separately instead of in one long task. */}
-          <Suspense>
-            <Header />
-          </Suspense>
-          <main>
-            <Suspense>{children}</Suspense>
-          </main>
-          <Suspense>
-            <Footer />
-          </Suspense>
+          <Header />
+          <main>{children}</main>
+          <Footer />
           <FloatingContact />
+          <ScrollReveal />
         </div>
       </body>
     </html>

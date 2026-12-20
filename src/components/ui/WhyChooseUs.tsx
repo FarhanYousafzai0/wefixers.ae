@@ -1,4 +1,5 @@
 import { Cpu, MapPin, Scale, ShieldCheck, UserCheck, Zap } from "lucide-react";
+import { Eyebrow } from "@/components/ui/Eyebrow";
 import { CardCarousel } from "./CardCarousel";
 
 const reasons = [
@@ -55,7 +56,7 @@ export function WhyChooseUs({
           count={reasons.length}
           heading={
             <div className="text-left max-w-2xl space-y-2">
-              <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">{badge}</span>
+              <Eyebrow>{badge}</Eyebrow>
               <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">{title}</h2>
               <p className="text-gray-500 text-xs sm:text-sm leading-relaxed">{subtitle}</p>
             </div>
@@ -64,11 +65,9 @@ export function WhyChooseUs({
           {reasons.map((reason) => (
             <article
               key={reason.title}
-              className="p-6 rounded-lg bg-white border border-gray-200/85 hover:border-gray-300 shadow-xs transition-all duration-300 group flex flex-col items-start text-left snap-start shrink-0 w-[85%] sm:w-[320px] md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)]"
+              className="p-6 rounded-lg bg-white border border-gray-200/85 card flex flex-col items-start text-left snap-start shrink-0 w-[85%] sm:w-[320px] md:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)]"
             >
-              <div className="p-2.5 bg-gray-50 rounded-lg group-hover:bg-blue-50/50 transition-colors duration-300 mb-4 border border-gray-100">
-                {reason.icon}
-              </div>
+              <div className="card-icon p-2.5 bg-gray-50 rounded-lg mb-4 border border-gray-100">{reason.icon}</div>
               <h3 className="text-sm font-black text-gray-900 mb-2">{reason.title}</h3>
               <p className="text-gray-500 text-xs leading-relaxed">{reason.description}</p>
             </article>

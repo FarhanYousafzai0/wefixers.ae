@@ -3,7 +3,7 @@ import { qualityCheckpoints } from "@/content/iphone13-screen";
 
 export function Iphone13Hero() {
   return (
-    <div className="bg-slate-900 text-white py-28 sm:py-36 md:py-40 relative overflow-hidden">
+    <div className="bg-slate-900 text-white pt-24 pb-14 sm:py-32 md:py-40 relative overflow-hidden">
       <div className="absolute inset-0 bg-blue-600/5 pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -18,27 +18,27 @@ export function Iphone13Hero() {
             </h1>
             <p className="text-slate-300 text-sm sm:text-base max-w-3xl leading-relaxed">
               Expert-led Super Retina XDR screen restoration in Dubai. Fully preserve{" "}
-              <span className="text-white font-bold">TrueTone Calibration</span>, prevent warning logs, restore factory-spec water sealing,
-              and fix the infamous 13 Pro green/white screens of death.
+              <span className="text-white font-bold">TrueTone Calibration</span>, prevent warning logs, restore factory-spec water
+              sealing, and fix the infamous 13 Pro green/white screens of death.
             </p>
             <div className="flex flex-wrap items-center gap-4 text-xs font-sans font-medium text-slate-300 pt-2">
               <span className="flex items-center gap-1">
                 <MapPin className="w-3.5 h-3.5 text-blue-500" />
                 Dubai-Wide Coverage
               </span>
-              <span className="text-slate-500/40">|</span>
+              <span className="hidden sm:inline text-slate-500/40">|</span>
               <span className="flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5 text-blue-500" />
                 25-Minute Rapid Doorstep Fix
               </span>
-              <span className="text-slate-500/40">|</span>
+              <span className="hidden sm:inline text-slate-500/40">|</span>
               <span className="flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
                 High Quality Screens
               </span>
             </div>
           </div>
-          <div className="lg:col-span-4 bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
+          <div className="lg:col-span-4 hero-in bg-slate-800/50 border border-slate-700/60 rounded-2xl p-6 space-y-4 backdrop-blur-xs">
             <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Premium Quality Checkpoints</p>
             <div className="space-y-2.5">
               {qualityCheckpoints.map((checkpoint) => (

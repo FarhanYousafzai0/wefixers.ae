@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import { ServiceCenterCard } from "@/components/ui/ServiceCenterCard";
+import { TopicCard } from "@/components/ui/TopicCard";
 import { site } from "@/config/site";
 import type { ModelContent } from "./types";
 
@@ -23,12 +24,9 @@ export function SeoSection({ content, cardsHeading, expertise }: Props) {
               <h3 className="text-xs font-black uppercase text-gray-900 tracking-wider">{cardsHeading}</h3>
               <div className="grid grid-cols-1 gap-4">
                 {content.seoCards.map((card) => (
-                  <div key={card.title} className="bg-white p-4 rounded-lg border border-gray-200/80 space-y-1.5 shadow-2xs">
-                    <h4 className="text-xs font-black text-blue-600 font-sans">{card.title}</h4>
-                    <p className="text-xs text-gray-600 leading-relaxed font-sans font-normal">
-                      <EmphasisedText text={card.body} />
-                    </p>
-                  </div>
+                  <TopicCard key={card.title} title={card.title} compact>
+                    <EmphasisedText text={card.body} />
+                  </TopicCard>
                 ))}
               </div>
             </div>

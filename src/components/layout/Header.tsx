@@ -1,5 +1,6 @@
+import { CalendarCheck, PhoneCall, ShieldCheck } from "lucide-react";
 import Link from "next/link";
-import { PhoneCall } from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Logo } from "@/components/ui/Logo";
 import { site, telHref } from "@/config/site";
 import { bookingHref } from "@/lib/routes";
@@ -24,7 +25,8 @@ export function Header() {
             <Link href="/" aria-label={`${site.name} home`}>
               <Logo id="logo-header" />
             </Link>
-            <span className="hidden sm:inline-block text-[10px] bg-emerald-50 text-emerald-700 border border-emerald-100 px-2 py-0.5 rounded-md uppercase font-black tracking-wider">
+            <span className="hidden sm:inline-flex md:hidden xl:inline-flex items-center gap-1 text-[10px] bg-emerald-50 text-emerald-700 border border-emerald-100 px-2 py-0.5 rounded-md uppercase font-black tracking-wider">
+              <ShieldCheck className="w-3 h-3" />
               Quality Standard
             </span>
           </div>
@@ -34,12 +36,9 @@ export function Header() {
               <span className="text-[9px] uppercase text-gray-400 font-black leading-none tracking-wider">Emergency Hotline</span>
               <span className="text-xs font-extrabold text-blue-600 leading-normal">{site.phone.display}</span>
             </a>
-            <Link
-              href={bookingHref()}
-              className="px-4 py-2 text-[11px] font-black uppercase tracking-wider text-white bg-blue-600 hover:bg-blue-700 rounded-md shadow-xs transition-all duration-200 border border-blue-600"
-            >
+            <ButtonLink href={bookingHref()} size="sm" icon={CalendarCheck} className="text-[11px]!">
               Book Now
-            </Link>
+            </ButtonLink>
           </div>
           <div className="flex items-center gap-3 md:hidden">
             <a

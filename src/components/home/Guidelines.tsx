@@ -1,4 +1,5 @@
 import { Activity, BookmarkCheck, CircleCheck, Cpu, Glasses, ShieldCheck, Zap } from "lucide-react";
+import { Eyebrow } from "@/components/ui/Eyebrow";
 import { GuidelineTabs } from "./GuidelineTabs";
 
 const chapters = [
@@ -71,11 +72,11 @@ export function Guidelines() {
     <section id="guidelines" className="py-16 bg-[#f8f9fa] border-b border-gray-200 scroll-mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-left max-w-3xl mb-12 space-y-2">
-          <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">Cleanroom Protocols</span>
+          <Eyebrow>Cleanroom Protocols</Eyebrow>
           <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">Technician Guidelines &amp; Protocol</h2>
           <p className="text-gray-500 text-xs sm:text-sm max-w-2xl leading-relaxed">
-            Uncompromising technical precision. Our repair specialists follow strict laboratory standards to guarantee your iPhone meets
-            original performance profiles.
+            Uncompromising technical precision. Our repair specialists follow strict laboratory standards to guarantee your iPhone
+            meets original performance profiles.
           </p>
         </div>
         <GuidelineTabs

@@ -21,7 +21,7 @@ Next.js (App Router, every page prerendered), React, TypeScript, Tailwind CSS 4,
 3. **Checks:** compare with the original on desktop and mobile, then links, booking, SEO and speed.
 
 ## Decisions
-- **Server first:** pages ship as HTML. Only the carousel, tabs, mobile menu and booking form use JavaScript.
+- **Server first:** pages ship as HTML. Only the carousel, tabs, filters, mobile menu, booking form and scroll fade-ins use JavaScript.
 - **One settings file:** phone, email, address and hours live in `src/config/site.ts`.
 - **No invented proof:** the original's reviews, ratings, customer counts and Apple certification claims are not carried over. `src/content/reviews.ts` is empty; the reviews section appears once real reviews are added.
 - **SEO:** titles, descriptions, keywords, JSON-LD and sitemap priorities follow the original.

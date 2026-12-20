@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import { WhyChooseUs } from "@/components/ui/WhyChooseUs";
 import { BookingForm } from "./BookingForm";
 import { CallToAction } from "./CallToAction";
@@ -13,30 +12,14 @@ export function HomePage() {
   return (
     <>
       <Hero />
-      <Suspense>
-        <WhyChooseUs />
-      </Suspense>
-      <Suspense>
-        <Services />
-      </Suspense>
-      <Suspense>
-        <CallToAction />
-      </Suspense>
-      <Suspense>
-        <Expertise />
-      </Suspense>
-      <Suspense>
-        <Guidelines />
-      </Suspense>
-      <Suspense>
-        <Reviews />
-      </Suspense>
-      <Suspense>
-        <HomeFaqs />
-      </Suspense>
-      <Suspense>
-        <BookingForm />
-      </Suspense>
+      <WhyChooseUs />
+      <Services />
+      <CallToAction />
+      <Expertise />
+      <Guidelines />
+      <Reviews />
+      <HomeFaqs />
+      <BookingForm />
     </>
   );
 }

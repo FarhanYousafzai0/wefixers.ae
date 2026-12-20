@@ -20,12 +20,7 @@ export function LocationPage({ id }: { id: LocationId }) {
       <LocationExpertise seoHeading={location.seoHeading} seoIntro={location.seoIntro} seoCards={location.seoCards} />
       <LocationFaqs id={id} areaName={areaName} shortName={shortName} faqs={location.faqs} />
       <NearbyLocations nearby={location.nearby} />
-      <LocationCta
-        areaName={areaName}
-        ctaHeading={location.ctaHeading}
-        ctaSubtext={location.ctaSubtext}
-        bookHref={bookHref}
-      />
+      <LocationCta areaName={areaName} ctaHeading={location.ctaHeading} ctaSubtext={location.ctaSubtext} bookHref={bookHref} />
     </div>
   );
 }

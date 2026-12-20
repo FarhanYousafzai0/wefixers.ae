@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useRef, useState, type KeyboardEvent } from "react";
+import { type KeyboardEvent, useId, useRef, useState } from "react";
 
 export interface ProcessStep {
   title: string;
@@ -74,9 +74,7 @@ export function ProcessStepper({ steps, label }: { steps: ProcessStep[]; label: 
             hidden={index !== active}
             className="bg-white/5 border border-white/10 rounded-2xl p-8 h-full flex flex-col justify-center"
           >
-            <span className="text-[10px] font-black text-blue-400 uppercase tracking-widest mb-3">
-              Step {stepNumber(index)}
-            </span>
+            <span className="text-[10px] font-black text-blue-400 uppercase tracking-widest mb-3">Step {stepNumber(index)}</span>
             <h3 className="text-xl font-black text-white mb-3">{step.title}</h3>
             <p className="text-sm text-slate-300 leading-relaxed">{step.desc}</p>
           </div>

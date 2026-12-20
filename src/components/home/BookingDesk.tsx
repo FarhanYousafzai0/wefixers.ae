@@ -1,10 +1,13 @@
 "use client";
 
-import { ChevronRight } from "lucide-react";
+import { CalendarCheck, ChevronRight } from "lucide-react";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useCallback, useEffect, useRef, useState, type ChangeEvent, type FormEvent, type ReactNode } from "react";
+import { type ChangeEvent, type FormEvent, type ReactNode, Suspense, useCallback, useEffect, useRef, useState } from "react";
+import { buttonClass } from "@/components/ui/ButtonLink";
 import { site } from "@/config/site";
 import {
+  type BookingErrors,
+  type BookingValues,
   bookingWhatsappHref,
   createTicketId,
   initialBooking,
@@ -14,8 +17,6 @@ import {
   timeSlots,
   todayInDubai,
   validateBooking,
-  type BookingErrors,
-  type BookingValues,
 } from "./booking";
 import { BookingConfirmation, type SubmittedBooking } from "./BookingConfirmation";
 
@@ -142,17 +143,13 @@ export function BookingDesk() {
             className={controlClass}
           />
         </Field>
-        <button
-          type="submit"
-          className="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-md transition-all shadow-xs flex items-center justify-center gap-1 cursor-pointer border border-blue-600"
-        >
+        <button type="submit" className={buttonClass({ className: "w-full" })}>
+          <CalendarCheck className="w-4 h-4" />
           <span>Submit Diagnostic Booking</span>
           <ChevronRight className="w-4 h-4" />
         </button>
       </form>
-      <div role="status">
-        {submitted && <BookingConfirmation booking={submitted} onDismiss={() => setSubmitted(null)} />}
-      </div>
+      <div role="status">{submitted && <BookingConfirmation booking={submitted} onDismiss={() => setSubmitted(null)} />}</div>
     </>
   );
 }

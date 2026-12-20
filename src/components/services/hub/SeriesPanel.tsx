@@ -1,6 +1,6 @@
-import { ShieldAlert, type LucideIcon } from "lucide-react";
-import Link from "next/link";
+import { CalendarCheck, type LucideIcon, ShieldAlert } from "lucide-react";
 import type { ReactNode } from "react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { bookingHref } from "@/lib/routes";
 import type { PriceTier, SeriesSummary } from "./types";
 
@@ -50,13 +50,13 @@ function SeriesProfile({ icon: Icon, title, caption, spec, failure, children }: 
 function PriceRow({ name, note, tone, recommended }: PriceTier) {
   return (
     <div
-      className={`flex items-center justify-between p-3.5 border rounded-lg ${
+      className={`flex items-center justify-between gap-3 p-3.5 border rounded-lg ${
         recommended ? "bg-blue-950/40 border-blue-900/40" : "bg-slate-800/50 border-slate-800"
       }`}
     >
       <div>
         {recommended ? (
-          <div className="flex items-center gap-1">
+          <div className="flex items-center flex-wrap gap-x-1.5 gap-y-1">
             <h4 className="text-xs font-black text-white">{name}</h4>
             <span className="bg-emerald-500/10 text-emerald-400 text-[8px] font-black px-1.5 py-0.5 rounded uppercase">
               Recommended
@@ -67,7 +67,7 @@ function PriceRow({ name, note, tone, recommended }: PriceTier) {
         )}
         <p className="text-[9px] text-slate-400">{note}</p>
       </div>
-      <p className={`text-[10px] font-extrabold uppercase tracking-normal whitespace-nowrap ${PRICE_TONES[tone]}`}>
+      <p className={`text-[10px] font-extrabold uppercase tracking-normal text-right min-w-18 ${PRICE_TONES[tone]}`}>
         Lowest Price on Demand
       </p>
     </div>
@@ -105,12 +105,9 @@ function QuoteCard({ heading, intro, tiers, leadTime, booking }: QuoteProps) {
           <span className="font-bold text-blue-400">{leadTime.value}</span>
         </div>
       </div>
-      <Link
-        href={bookingHref(booking.service)}
-        className="block text-center w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs uppercase tracking-wider rounded-xl transition-all cursor-pointer border border-blue-600"
-      >
+      <ButtonLink href={bookingHref(booking.service)} prefetch={false} icon={CalendarCheck} arrow className="w-full">
         {booking.label}
-      </Link>
+      </ButtonLink>
     </div>
   );
 }

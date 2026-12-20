@@ -1,8 +1,9 @@
 "use client";
 
+import { CalendarCheck, ChevronDown, Menu, PhoneCall, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { ChevronDown, Menu, PhoneCall, X } from "lucide-react";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Logo } from "@/components/ui/Logo";
 import { site, telHref } from "@/config/site";
 import type { NavItem } from "./nav-data";
@@ -87,12 +88,9 @@ export function MobileMenu({ entries }: { entries: MobileNavEntry[] }) {
             <PhoneCall className="w-4 h-4 text-blue-600" />
             <span>{site.phone.display}</span>
           </a>
-          <Link
-            href="/#booking-form"
-            className="block w-full py-2.5 text-center text-[11px] font-black uppercase tracking-wider text-white bg-blue-600 hover:bg-blue-700 rounded-md shadow-xs border border-blue-600"
-          >
+          <ButtonLink href="/#booking-form" icon={CalendarCheck} className="w-full">
             Book Free Diagnostic
-          </Link>
+          </ButtonLink>
           <p className="pt-2 text-center text-[9px] text-slate-400 font-black uppercase tracking-wider">
             Dubai&apos;s iPhone Specialty Lab
           </p>

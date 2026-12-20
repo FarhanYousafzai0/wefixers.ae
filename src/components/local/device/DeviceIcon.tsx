@@ -6,6 +6,7 @@ import {
   Fan,
   HardDrive,
   Keyboard,
+  type LucideIcon,
   Monitor,
   PencilLine,
   Plug,
@@ -16,7 +17,6 @@ import {
   Volume2,
   Wrench,
   Zap,
-  type LucideIcon,
 } from "lucide-react";
 import type { DeviceIconName } from "@/content/devices";
 

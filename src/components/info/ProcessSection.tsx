@@ -1,4 +1,4 @@
-import { ProcessStepper, type ProcessStep } from "./ProcessStepper";
+import { type ProcessStep, ProcessStepper } from "./ProcessStepper";
 
 type Props = { heading: string; intro: string; steps: ProcessStep[] };
 

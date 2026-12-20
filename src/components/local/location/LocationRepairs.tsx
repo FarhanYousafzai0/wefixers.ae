@@ -1,5 +1,6 @@
 import { Battery, Camera, Clock, Droplets, Smartphone, TriangleAlert } from "lucide-react";
 import Link from "next/link";
+import { Eyebrow } from "@/components/ui/Eyebrow";
 import type { LocationContent } from "@/content/locations";
 import { pathFor } from "@/lib/routes";
 
@@ -45,17 +46,14 @@ export function LocationDamage({ areaName, commonDamage }: Pick<LocationContent,
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">The Damage We See Most in {areaName}</h2>
           <p className="text-sm text-slate-400 leading-relaxed">
-            The failure patterns in this area are predictable — and knowing them means our van arrives already carrying the part your
-            iPhone needs.
+            The failure patterns in this area are predictable — and knowing them means our van arrives already carrying the part
+            your iPhone needs.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {commonDamage.map((damage) => (
-            <div
-              key={damage.title}
-              className="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-3 hover:border-blue-500/40 transition-colors"
-            >
-              <div className="h-11 w-11 rounded-xl bg-blue-600/20 border border-blue-500/20 text-blue-400 flex items-center justify-center">
+            <div key={damage.title} className="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-3 card reveal">
+              <div className="card-icon h-11 w-11 rounded-xl bg-blue-600/20 border border-blue-500/20 text-blue-400 flex items-center justify-center">
                 <TriangleAlert className="w-5 h-5" />
               </div>
               <h3 className="font-black text-white text-sm tracking-tight">{damage.title}</h3>
@@ -72,10 +70,11 @@ export function LocationServices({ areaName }: Pick<LocationContent, "areaName">
   return (
     <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <div className="text-left max-w-3xl mb-8 space-y-2">
-        <span className="text-[10px] font-black text-blue-600 tracking-wider uppercase">Available Here</span>
+        <Eyebrow>Available Here</Eyebrow>
         <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">Repairs We Perform in {areaName}</h2>
         <p className="text-xs sm:text-sm text-gray-500 leading-relaxed">
-          The full mobile laboratory comes to you — every one of these is completed on site, in front of you, with genuine paired parts.
+          The full mobile laboratory comes to you — every one of these is completed on site, in front of you, with genuine paired
+          parts.
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -83,12 +82,14 @@ export function LocationServices({ areaName }: Pick<LocationContent, "areaName">
           <Link
             key={page}
             href={pathFor(page)}
-            className="block text-left bg-white border border-gray-200 rounded-2xl p-6 space-y-3 hover:border-blue-500/50 hover:shadow-sm transition-all shadow-xs cursor-pointer group"
+            className="block text-left bg-white border border-gray-200 rounded-2xl p-6 space-y-3 card reveal shadow-xs cursor-pointer group"
           >
-            <div className="h-11 w-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100">
+            <div className="card-icon h-11 w-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100">
               <Icon className="w-5 h-5" />
             </div>
-            <h3 className="font-black text-gray-900 text-sm tracking-tight group-hover:text-blue-600 transition-colors">{title}</h3>
+            <h3 className="font-black text-gray-900 text-sm tracking-tight group-hover:text-blue-600 transition-colors">
+              {title}
+            </h3>
             <p className="text-xs text-gray-500 leading-relaxed">{desc}</p>
             <p className="text-[10px] font-black text-gray-400 uppercase tracking-wider flex items-center gap-1 pt-1">
               <Clock className="w-3 h-3" /> {time}

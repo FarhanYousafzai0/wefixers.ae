@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { type KeyboardEvent, type ReactNode, useId, useRef, useState } from "react";
 
 type Tab = { title: string; subtitle: string; icon: ReactNode; panel: ReactNode };
 
@@ -59,7 +59,9 @@ export function GuidelineTabs({ tabs }: { tabs: Tab[] }) {
                     : "bg-transparent border-transparent hover:bg-gray-100 text-slate-600"
                 }`}
               >
-                <span className={`p-2 rounded-md border shrink-0 ${selected ? "bg-blue-50 border-blue-200" : "bg-white border-gray-200"}`}>
+                <span
+                  className={`p-2 rounded-md border shrink-0 ${selected ? "bg-blue-50 border-blue-200" : "bg-white border-gray-200"}`}
+                >
                   {tab.icon}
                 </span>
                 <span>

@@ -1,5 +1,5 @@
 import { PlainHeading } from "./SectionHeadings";
-import { VariantTabs, type VariantTab } from "./VariantTabs";
+import { type VariantTab, VariantTabs } from "./VariantTabs";
 
 type Props = {
   eyebrow: string;

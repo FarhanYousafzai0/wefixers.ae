@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useRef, useState, type KeyboardEvent } from "react";
+import { type KeyboardEvent, useId, useRef, useState } from "react";
 import type { ProcessStep } from "@/content/devices";
 
 const stepNumber = (index: number) => String(index + 1).padStart(2, "0");
@@ -27,7 +27,13 @@ export function ProcessStepper({ label, steps }: { label: string; steps: Process
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6">
-      <div role="tablist" aria-label={label} aria-orientation="vertical" onKeyDown={onKeyDown} className="lg:col-span-5 space-y-2">
+      <div
+        role="tablist"
+        aria-label={label}
+        aria-orientation="vertical"
+        onKeyDown={onKeyDown}
+        className="lg:col-span-5 space-y-2"
+      >
         {steps.map((step, index) => {
           const selected = index === active;
           return (

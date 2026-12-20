@@ -49,9 +49,9 @@ type Props = {
 
 export function ServiceOptions({ title, description, doorstepTime, copy }: Props) {
   const footers: Record<OptionKey, string> = {
-    doorstep: `⚡ ${doorstepTime}`,
-    pickup: "🔄 Door-to-Door Service",
-    walkIn: "📍 JBR Murjan 1 Location",
+    doorstep: doorstepTime,
+    pickup: "Door-to-Door Service",
+    walkIn: "JBR Murjan 1 Location",
   };
 
   return (
@@ -62,7 +62,7 @@ export function ServiceOptions({ title, description, doorstepTime, copy }: Props
           {options.map(({ key, icon: Icon, ...option }) => (
             <div
               key={key}
-              className="bg-white border border-gray-200 rounded-2xl p-6 space-y-4 hover:border-blue-500/40 transition-colors shadow-2xs flex flex-col justify-between"
+              className="bg-white border border-gray-200 rounded-2xl p-6 space-y-4 card reveal shadow-2xs flex flex-col justify-between"
             >
               <div className="space-y-4">
                 <div className={`h-12 w-12 rounded-xl flex items-center justify-center border ${option.iconTone}`}>
@@ -75,9 +75,16 @@ export function ServiceOptions({ title, description, doorstepTime, copy }: Props
                 </div>
               </div>
               <div className="pt-4 border-t border-gray-200/60 mt-auto">
-                <div className={`text-[10px] font-bold border p-2 rounded flex items-center justify-between ${option.footerTone}`}>
-                  <span>{footers[key]}</span>
-                  <span className={`text-white font-extrabold text-[8px] px-2 py-0.5 rounded ${option.tagTone}`}>{option.tag}</span>
+                <div
+                  className={`text-[10px] font-bold border p-2 rounded flex items-center justify-between ${option.footerTone}`}
+                >
+                  <span className="flex items-center gap-1.5">
+                    <Icon className="w-3.5 h-3.5 shrink-0" />
+                    {footers[key]}
+                  </span>
+                  <span className={`text-white font-extrabold text-[8px] px-2 py-0.5 rounded ${option.tagTone}`}>
+                    {option.tag}
+                  </span>
                 </div>
               </div>
             </div>

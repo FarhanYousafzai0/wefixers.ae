@@ -1,4 +1,6 @@
 import { ChevronDown } from "lucide-react";
+import { Eyebrow } from "@/components/ui/Eyebrow";
+import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { whatsappHref } from "@/config/site";
 import { homeFaqs } from "@/content/home-faqs";
 
@@ -7,7 +9,7 @@ export function HomeFaqs() {
     <section id="faqs" className="py-16 bg-[#f8f9fa] border-b border-gray-200 scroll-mt-16">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         <div className="text-left mb-10 space-y-2">
-          <span className="block text-[10px] font-black text-blue-600 tracking-wider uppercase">Customer Queries</span>
+          <Eyebrow>Customer Queries</Eyebrow>
           <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">Frequently Asked Questions</h2>
           <p className="text-gray-500 text-xs sm:text-sm max-w-2xl leading-relaxed">
             Transparent answers to all your concerns about parts, locations, safety, and warranties.
@@ -39,7 +41,8 @@ export function HomeFaqs() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 mt-2 text-blue-600 hover:text-blue-800 font-black text-xs transition-colors uppercase tracking-wider"
           >
-            Ask Technician on WhatsApp →
+            <WhatsAppIcon className="w-4 h-4" />
+            Ask Technician on WhatsApp
           </a>
         </div>
       </div>
